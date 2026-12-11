@@ -1,0 +1,4 @@
+{
+  "gmc": {"modules": "gmc"},
+  "B015": {"modules": "B", "settings": {"buffer": 0.15}}
+}
