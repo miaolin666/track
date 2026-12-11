@@ -1,0 +1,29 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+uav0000119_02301_v: 179 frames, 2 events, baseline reproduced
+uav0000009_03358_v: 219 frames, 1 events, baseline reproduced
+uav0000161_00000_v: 308 frames, 2 events, baseline reproduced
+uav0000188_00000_v: 260 frames, 1 events, baseline reproduced
+uav0000088_00290_v: 296 frames, 87 events, baseline reproduced
+uav0000073_00600_v: 328 frames, 21 events, baseline reproduced
+uav0000249_02688_v: 244 frames, 0 events, baseline reproduced
+uav0000073_04464_v: 312 frames, 112 events, baseline reproduced
+uav0000077_00720_v: 780 frames, 1 events, baseline reproduced
+uav0000297_00000_v: 146 frames, 28 events, baseline reproduced
+uav0000249_00001_v: 360 frames, 1 events, baseline reproduced
+uav0000201_00000_v: 677 frames, 4 events, baseline reproduced
+uav0000306_00230_v: 420 frames, 3 events, baseline reproduced
+uav0000120_04775_v: 1000 frames, 6 events, baseline reproduced
+uav0000370_00001_v: 265 frames, 0 events, baseline reproduced
+uav0000297_02761_v: 373 frames, 47 events, baseline reproduced
+uav0000355_00001_v: 468 frames, 3 events, baseline reproduced
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+gmc {'HOTA': 27.739, 'AssA': 34.355, 'IDF1': 33.915, 'MOTA': 17.521, 'IDSW': 967, 'FP': 16353, 'FN': 70259} same_id 89 {}
+B010 {'HOTA': 28.136, 'AssA': 35.172, 'IDF1': 34.426, 'MOTA': 17.391, 'IDSW': 918, 'FP': 16885, 'FN': 69915} same_id 92 {'added_geometric_edges': 4634, 'removed_geometric_edges': 0}
+B020 {'HOTA': 28.384, 'AssA': 35.678, 'IDF1': 35.077, 'MOTA': 17.311, 'IDSW': 897, 'FP': 17189, 'FN': 69716} same_id 88 {'added_geometric_edges': 9262, 'removed_geometric_edges': 0}
+AB010 {'HOTA': 27.908, 'AssA': 34.543, 'IDF1': 34.077, 'MOTA': 17.381, 'IDSW': 915, 'FP': 16906, 'FN': 69907} same_id 91 {'added_geometric_edges': 4597, 'removed_geometric_edges': 0, 'direction_changed_edges': 79804}
