@@ -1,0 +1,12 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+uav0000086_00000_v: 464 frames, 39 events, baseline reproduced
+uav0000117_02622_v: 349 frames, 2 events, baseline reproduced
+uav0000137_00458_v: 233 frames, 9 events, baseline reproduced
+uav0000182_00000_v: 363 frames, 1 events, baseline reproduced
+uav0000268_05773_v: 978 frames, 0 events, baseline reproduced
+uav0000305_00000_v: 184 frames, 0 events, baseline reproduced
+uav0000339_00001_v: 275 frames, 6 events, baseline reproduced
+kf MOTA=32.857 HOTA=38.698 AssA=46.943 IDF1=48.96 IDSW=165 FP=4630 FN=16962
+ols MOTA=32.82 HOTA=38.237 AssA=45.726 IDF1=47.967 IDSW=173 FP=4639 FN=16957
+robust MOTA=32.734 HOTA=37.949 AssA=45.08 IDF1=47.619 IDSW=169 FP=4662 FN=16966
+quality MOTA=32.764 HOTA=38.066 AssA=45.323 IDF1=48.084 IDSW=171 FP=4650 FN=16966
