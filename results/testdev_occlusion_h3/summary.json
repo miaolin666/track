@@ -1,0 +1,117 @@
+{
+  "protocol": {
+    "min_occlusion_frames": 2,
+    "before_max_clear_frames": 3,
+    "after_max_clear_frames": 5,
+    "match_iou": 0.5,
+    "detection_conf": 0.1,
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "tracks": "/root/autodl-tmp/results/testdev_960_h3"
+  },
+  "all_events": {
+    "events": 319,
+    "same_id": 72,
+    "switched_id": 68,
+    "no_track_after": 34,
+    "no_track_before": 145,
+    "same_id_pct": 22.571
+  },
+  "detected_before_and_after": {
+    "events": 203,
+    "same_id": 72,
+    "switched_id": 67,
+    "no_track_after": 27,
+    "no_track_before": 37,
+    "same_id_pct": 35.468
+  },
+  "detected_before_and_after_with_heavy_occlusion": {
+    "events": 48,
+    "same_id": 3,
+    "switched_id": 23,
+    "no_track_after": 12,
+    "no_track_before": 10,
+    "same_id_pct": 6.25
+  },
+  "events_without_matched_detection_after": 69,
+  "recovery_failures_with_detections": {
+    "switched_id": {
+      "events": 67,
+      "first_detection_score_band": {
+        "high": 60,
+        "low": 7
+      },
+      "original_id_unmatched_frames": {
+        "5": 3,
+        "19": 3,
+        "9": 3,
+        "147": 1,
+        "70": 1,
+        "54": 1,
+        "45": 1,
+        "148": 1,
+        "28": 3,
+        "2": 1,
+        "17": 2,
+        "34": 1,
+        "3": 2,
+        "64": 1,
+        "4": 5,
+        "15": 2,
+        "31": 2,
+        "65": 1,
+        "47": 1,
+        "11": 3,
+        "12": 2,
+        "0": 1,
+        "21": 2,
+        "6": 2,
+        "60": 2,
+        "36": 1,
+        "10": 2,
+        "16": 3,
+        "101": 1,
+        "51": 1,
+        "55": 1,
+        "8": 2,
+        "78": 1,
+        "20": 1,
+        "49": 1,
+        "24": 1,
+        "29": 1,
+        "7": 1,
+        "13": 1,
+        "42": 1,
+        "14": 1
+      }
+    },
+    "no_track_after": {
+      "events": 27,
+      "first_detection_score_band": {
+        "low": 14,
+        "high": 13
+      },
+      "original_id_unmatched_frames": {
+        "2": 2,
+        "27": 1,
+        "0": 2,
+        "33": 1,
+        "43": 1,
+        "1": 2,
+        "48": 1,
+        "16": 1,
+        "10": 2,
+        "15": 1,
+        "37": 1,
+        "28": 2,
+        "13": 1,
+        "4": 3,
+        "12": 1,
+        "8": 1,
+        "3": 2,
+        "9": 1,
+        "5": 1
+      }
+    }
+  }
+}
