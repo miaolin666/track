@@ -1,0 +1,234 @@
+{
+  "baseline": {
+    "tracker": {
+      "tracker_type": "bytetrack",
+      "track_high_thresh": 0.25,
+      "track_low_thresh": 0.1,
+      "new_track_thresh": 0.25,
+      "track_buffer": 30,
+      "match_thresh": 0.8,
+      "fuse_score": true
+    },
+    "combined": {
+      "HOTA": 34.601,
+      "DetA": 30.641,
+      "AssA": 39.292,
+      "IDF1": 41.473,
+      "MOTA": 30.444,
+      "IDSW": 307,
+      "FP": 4623,
+      "FN": 17609,
+      "MOTP": 73.011,
+      "TP": 14795
+    },
+    "sequences": {
+      "uav0000086_00000_v": {
+        "HOTA": 44.09,
+        "DetA": 42.786,
+        "AssA": 45.553,
+        "IDF1": 55.746,
+        "MOTA": 47.835,
+        "IDSW": 90,
+        "FP": 2509,
+        "FN": 5173,
+        "MOTP": 73.104,
+        "TP": 9726
+      },
+      "uav0000117_02622_v": {
+        "HOTA": 20.492,
+        "DetA": 22.27,
+        "AssA": 19.166,
+        "IDF1": 24.073,
+        "MOTA": 23.126,
+        "IDSW": 162,
+        "FP": 501,
+        "FN": 5613,
+        "MOTP": 71.176,
+        "TP": 2551
+      },
+      "uav0000137_00458_v": {
+        "HOTA": 32.083,
+        "DetA": 26.322,
+        "AssA": 39.586,
+        "IDF1": 37.365,
+        "MOTA": 21.704,
+        "IDSW": 34,
+        "FP": 598,
+        "FN": 2337,
+        "MOTP": 75.902,
+        "TP": 1455
+      },
+      "uav0000182_00000_v": {
+        "HOTA": 20.774,
+        "DetA": 13.167,
+        "AssA": 33.078,
+        "IDF1": 23.377,
+        "MOTA": -25.68,
+        "IDSW": 5,
+        "FP": 415,
+        "FN": 642,
+        "MOTP": 69.268,
+        "TP": 203
+      },
+      "uav0000268_05773_v": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "IDF1": 0.0,
+        "MOTA": -20.988,
+        "IDSW": 0,
+        "FP": 187,
+        "FN": 891,
+        "MOTP": 0.0,
+        "TP": 0
+      },
+      "uav0000305_00000_v": {
+        "HOTA": 4.936,
+        "DetA": 2.345,
+        "AssA": 10.437,
+        "IDF1": 6.328,
+        "MOTA": -53.519,
+        "IDSW": 0,
+        "FP": 317,
+        "FN": 512,
+        "MOTP": 63.482,
+        "TP": 28
+      },
+      "uav0000339_00001_v": {
+        "HOTA": 21.751,
+        "DetA": 18.479,
+        "AssA": 25.739,
+        "IDF1": 25.803,
+        "MOTA": 21.998,
+        "IDSW": 16,
+        "FP": 96,
+        "FN": 2441,
+        "MOTP": 73.729,
+        "TP": 832
+      }
+    }
+  },
+  "short_lost_recovery": {
+    "tracker": {
+      "tracker_type": "bytetrack",
+      "track_high_thresh": 0.25,
+      "track_low_thresh": 0.1,
+      "new_track_thresh": 0.25,
+      "track_buffer": 30,
+      "match_thresh": 0.8,
+      "fuse_score": true
+    },
+    "combined": {
+      "HOTA": 35.6,
+      "DetA": 31.059,
+      "AssA": 41.018,
+      "IDF1": 43.417,
+      "MOTA": 30.218,
+      "IDSW": 313,
+      "FP": 5005,
+      "FN": 17294,
+      "MOTP": 72.881,
+      "TP": 15110
+    },
+    "sequences": {
+      "uav0000086_00000_v": {
+        "HOTA": 45.489,
+        "DetA": 43.183,
+        "AssA": 48.029,
+        "IDF1": 58.796,
+        "MOTA": 47.755,
+        "IDSW": 87,
+        "FP": 2663,
+        "FN": 5034,
+        "MOTP": 73.017,
+        "TP": 9865
+      },
+      "uav0000117_02622_v": {
+        "HOTA": 20.875,
+        "DetA": 23.082,
+        "AssA": 19.192,
+        "IDF1": 24.65,
+        "MOTA": 23.297,
+        "IDSW": 176,
+        "FP": 587,
+        "FN": 5499,
+        "MOTP": 70.932,
+        "TP": 2665
+      },
+      "uav0000137_00458_v": {
+        "HOTA": 32.873,
+        "DetA": 26.288,
+        "AssA": 41.55,
+        "IDF1": 39.34,
+        "MOTA": 20.2,
+        "IDSW": 26,
+        "FP": 677,
+        "FN": 2323,
+        "MOTP": 75.888,
+        "TP": 1469
+      },
+      "uav0000182_00000_v": {
+        "HOTA": 20.87,
+        "DetA": 13.463,
+        "AssA": 32.683,
+        "IDF1": 22.984,
+        "MOTA": -26.746,
+        "IDSW": 5,
+        "FP": 432,
+        "FN": 634,
+        "MOTP": 69.147,
+        "TP": 211
+      },
+      "uav0000268_05773_v": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "IDF1": 0.0,
+        "MOTA": -20.988,
+        "IDSW": 0,
+        "FP": 187,
+        "FN": 891,
+        "MOTP": 0.0,
+        "TP": 0
+      },
+      "uav0000305_00000_v": {
+        "HOTA": 6.427,
+        "DetA": 2.757,
+        "AssA": 15.011,
+        "IDF1": 6.889,
+        "MOTA": -60.185,
+        "IDSW": 0,
+        "FP": 357,
+        "FN": 508,
+        "MOTP": 62.654,
+        "TP": 32
+      },
+      "uav0000339_00001_v": {
+        "HOTA": 22.279,
+        "DetA": 19.034,
+        "AssA": 26.188,
+        "IDF1": 26.396,
+        "MOTA": 22.823,
+        "IDSW": 19,
+        "FP": 102,
+        "FN": 2405,
+        "MOTP": 73.518,
+        "TP": 868
+      }
+    },
+    "recovery_rule": {
+      "max_normalized_center_distance": 0.6,
+      "max_width_and_height_ratio": 1.5,
+      "uses_original_lost_track_age_limit": true,
+      "edges_by_sequence": {
+        "uav0000086_00000_v": 70,
+        "uav0000117_02622_v": 141,
+        "uav0000137_00458_v": 56,
+        "uav0000182_00000_v": 13,
+        "uav0000268_05773_v": 0,
+        "uav0000305_00000_v": 10,
+        "uav0000339_00001_v": 15
+      }
+    }
+  }
+}
