@@ -1,3 +1,6 @@
 *.sh text eol=lf
 *.patch -text
 *.xlsx binary
+results/** -text
+server-scripts/** -text
+autodl-results.sha256 text eol=lf
