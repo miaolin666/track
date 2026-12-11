@@ -1,0 +1,280 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+uav0000009_03358_v: 219 frames
+uav0000073_00600_v: 328 frames
+uav0000073_04464_v: 312 frames
+uav0000077_00720_v: 780 frames
+uav0000088_00290_v: 296 frames
+uav0000119_02301_v: 179 frames
+uav0000120_04775_v: 1000 frames
+uav0000161_00000_v: 308 frames
+uav0000188_00000_v: 260 frames
+uav0000201_00000_v: 677 frames
+uav0000249_00001_v: 360 frames
+uav0000249_02688_v: 244 frames
+uav0000297_00000_v: 146 frames
+uav0000297_02761_v: 373 frames
+uav0000306_00230_v: 420 frames
+uav0000355_00001_v: 468 frames
+uav0000370_00001_v: 265 frames
+bytetrack_gmc MOTA=17.521 HOTA=27.739 AssA=34.355 IDF1=33.915 IDSW=967 FP=16353 FN=70259
+h3_gmc MOTA=16.905 HOTA=27.711 AssA=33.781 IDF1=34.506 IDSW=999 FP=17938 FN=69297
+h3_gmc_age5 MOTA=17.166 HOTA=27.644 AssA=33.857 IDF1=33.89 IDSW=969 FP=17197 FN=69790
+frame_supervision MOTA=17.244 HOTA=27.962 AssA=34.449 IDF1=34.473 IDSW=955 FP=17373 FN=69546
+future_supervision MOTA=17.258 HOTA=28.025 AssA=34.583 IDF1=34.532 IDSW=955 FP=17365 FN=69539
+uav0000009_03358_v: 1 occlusion events
+uav0000073_00600_v: 21 occlusion events
+uav0000073_04464_v: 112 occlusion events
+uav0000077_00720_v: 1 occlusion events
+uav0000088_00290_v: 87 occlusion events
+uav0000119_02301_v: 2 occlusion events
+uav0000120_04775_v: 6 occlusion events
+uav0000161_00000_v: 2 occlusion events
+uav0000188_00000_v: 1 occlusion events
+uav0000201_00000_v: 4 occlusion events
+uav0000249_00001_v: 1 occlusion events
+uav0000249_02688_v: 0 occlusion events
+uav0000297_00000_v: 28 occlusion events
+uav0000297_02761_v: 47 occlusion events
+uav0000306_00230_v: 3 occlusion events
+uav0000355_00001_v: 3 occlusion events
+uav0000370_00001_v: 0 occlusion events
+{
+  "protocol": {
+    "min_occlusion_frames": 2,
+    "before_max_clear_frames": 3,
+    "after_max_clear_frames": 5,
+    "match_iou": 0.5,
+    "detection_conf": 0.1,
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "tracks": "/root/autodl-tmp/results/recovery_supervision_20261204/testdev_tracking/frame_supervision"
+  },
+  "all_events": {
+    "events": 319,
+    "same_id": 91,
+    "switched_id": 56,
+    "no_track_after": 28,
+    "no_track_before": 144,
+    "same_id_pct": 28.527
+  },
+  "detected_before_and_after": {
+    "events": 203,
+    "same_id": 90,
+    "switched_id": 56,
+    "no_track_after": 20,
+    "no_track_before": 37,
+    "same_id_pct": 44.335
+  },
+  "detected_before_and_after_with_heavy_occlusion": {
+    "events": 48,
+    "same_id": 7,
+    "switched_id": 16,
+    "no_track_after": 11,
+    "no_track_before": 14,
+    "same_id_pct": 14.583
+  },
+  "events_without_matched_detection_after": 69,
+  "recovery_failures_with_detections": {
+    "switched_id": {
+      "events": 56,
+      "first_detection_score_band": {
+        "high": 48,
+        "low": 8
+      },
+      "original_id_unmatched_frames": {
+        "25": 3,
+        "14": 2,
+        "44": 1,
+        "70": 1,
+        "54": 1,
+        "45": 1,
+        "148": 1,
+        "34": 1,
+        "69": 1,
+        "98": 1,
+        "172": 1,
+        "31": 1,
+        "15": 1,
+        "65": 1,
+        "47": 1,
+        "5": 3,
+        "7": 1,
+        "2": 4,
+        "57": 2,
+        "35": 1,
+        "17": 2,
+        "16": 2,
+        "9": 3,
+        "1": 2,
+        "51": 1,
+        "8": 2,
+        "58": 1,
+        "3": 1,
+        "13": 2,
+        "10": 3,
+        "40": 1,
+        "11": 1,
+        "4": 3,
+        "28": 1,
+        "0": 1,
+        "42": 1
+      }
+    },
+    "no_track_after": {
+      "events": 20,
+      "first_detection_score_band": {
+        "low": 11,
+        "high": 9
+      },
+      "original_id_unmatched_frames": {
+        "11": 1,
+        "27": 1,
+        "0": 2,
+        "33": 1,
+        "43": 1,
+        "2": 1,
+        "1": 2,
+        "48": 1,
+        "6": 1,
+        "78": 1,
+        "21": 1,
+        "13": 1,
+        "4": 1,
+        "9": 2,
+        "12": 1,
+        "8": 1,
+        "5": 1
+      }
+    }
+  }
+}
+Saved: /root/autodl-tmp/results/recovery_supervision_20261204/testdev_occlusion_frame_supervision
+uav0000009_03358_v: 1 occlusion events
+uav0000073_00600_v: 21 occlusion events
+uav0000073_04464_v: 112 occlusion events
+uav0000077_00720_v: 1 occlusion events
+uav0000088_00290_v: 87 occlusion events
+uav0000119_02301_v: 2 occlusion events
+uav0000120_04775_v: 6 occlusion events
+uav0000161_00000_v: 2 occlusion events
+uav0000188_00000_v: 1 occlusion events
+uav0000201_00000_v: 4 occlusion events
+uav0000249_00001_v: 1 occlusion events
+uav0000249_02688_v: 0 occlusion events
+uav0000297_00000_v: 28 occlusion events
+uav0000297_02761_v: 47 occlusion events
+uav0000306_00230_v: 3 occlusion events
+uav0000355_00001_v: 3 occlusion events
+uav0000370_00001_v: 0 occlusion events
+{
+  "protocol": {
+    "min_occlusion_frames": 2,
+    "before_max_clear_frames": 3,
+    "after_max_clear_frames": 5,
+    "match_iou": 0.5,
+    "detection_conf": 0.1,
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "tracks": "/root/autodl-tmp/results/recovery_supervision_20261204/testdev_tracking/future_supervision"
+  },
+  "all_events": {
+    "events": 319,
+    "same_id": 91,
+    "switched_id": 58,
+    "no_track_after": 27,
+    "no_track_before": 143,
+    "same_id_pct": 28.527
+  },
+  "detected_before_and_after": {
+    "events": 203,
+    "same_id": 90,
+    "switched_id": 58,
+    "no_track_after": 19,
+    "no_track_before": 36,
+    "same_id_pct": 44.335
+  },
+  "detected_before_and_after_with_heavy_occlusion": {
+    "events": 48,
+    "same_id": 7,
+    "switched_id": 18,
+    "no_track_after": 10,
+    "no_track_before": 13,
+    "same_id_pct": 14.583
+  },
+  "events_without_matched_detection_after": 69,
+  "recovery_failures_with_detections": {
+    "switched_id": {
+      "events": 58,
+      "first_detection_score_band": {
+        "high": 49,
+        "low": 9
+      },
+      "original_id_unmatched_frames": {
+        "25": 4,
+        "14": 2,
+        "44": 1,
+        "70": 1,
+        "54": 1,
+        "45": 2,
+        "148": 1,
+        "34": 1,
+        "69": 1,
+        "98": 1,
+        "172": 1,
+        "31": 1,
+        "15": 1,
+        "65": 1,
+        "47": 1,
+        "5": 3,
+        "2": 3,
+        "57": 2,
+        "35": 1,
+        "17": 2,
+        "16": 2,
+        "27": 1,
+        "1": 2,
+        "51": 1,
+        "8": 2,
+        "58": 1,
+        "3": 1,
+        "13": 2,
+        "10": 3,
+        "40": 1,
+        "6": 1,
+        "11": 1,
+        "4": 3,
+        "12": 1,
+        "28": 1,
+        "0": 1,
+        "9": 2,
+        "42": 1
+      }
+    },
+    "no_track_after": {
+      "events": 19,
+      "first_detection_score_band": {
+        "low": 11,
+        "high": 8
+      },
+      "original_id_unmatched_frames": {
+        "11": 1,
+        "27": 1,
+        "0": 2,
+        "33": 1,
+        "43": 1,
+        "2": 1,
+        "1": 2,
+        "48": 1,
+        "6": 1,
+        "78": 1,
+        "21": 1,
+        "12": 1,
+        "4": 1,
+        "9": 2,
+        "8": 1,
+        "5": 1
+      }
+    }
+  }
+}
+Saved: /root/autodl-tmp/results/recovery_supervision_20261204/testdev_occlusion_future_supervision

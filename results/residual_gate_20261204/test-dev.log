@@ -1,0 +1,36 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/process.py", line 263, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/results/residual_gate_20261204/validate_residual_gate.py", line 209, in replay_sequence
+    results[name] = evaluate_sequence(boxes, offsets, shape, annotation, wrapper, Boxes, make_metrics(),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/results/pre_occlusion_motion_20261204/sweep_visdrone_bytetrack.py", line 212, in evaluate_sequence
+    audit_recoveries(tracker, annotations.stem, number, gt, tracks, track_eval, last_matches, audit)
+  File "/root/autodl-tmp/results/pre_occlusion_motion_20261204/sweep_visdrone_bytetrack.py", line 172, in audit_recoveries
+    for track, age, history, score, cost, distance, ratio, *_ in tracker.recovery_attempts:
+                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'recovery_attempts'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/autodl-tmp/results/residual_gate_20261204/validate_residual_gate.py", line 295, in <module>
+    main()
+  File "/root/autodl-tmp/results/residual_gate_20261204/validate_residual_gate.py", line 290, in main
+    replayed = [future.result() for future in work]
+                ^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+AttributeError: 'types.SimpleNamespace' object has no attribute 'recovery_attempts'

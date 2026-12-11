@@ -1,0 +1,164 @@
+{
+  "dataset": "/root/autodl-tmp/VisDrone2019-MOT-val",
+  "reference": "/root/autodl-tmp/results/val_960_bytetrack_gmc/h3_gmc",
+  "sequences": [
+    "uav0000086_00000_v",
+    "uav0000137_00458_v"
+  ],
+  "verified_reference": true,
+  "minimum_observable_anchor_frames": 3,
+  "windows_exclude_decision_frame": true,
+  "counterfactuals": 120,
+  "by_horizon": {
+    "5": {
+      "outcomes": {
+        "insufficient_followup": 69,
+        "equal": 28,
+        "reject_better": 10,
+        "tradeoff": 4,
+        "accept_better": 9
+      },
+      "by_current_quality": {
+        "ignored_or_not_emitted": {
+          "insufficient_followup": 3
+        },
+        "no_pedestrian_match": {
+          "equal": 12,
+          "reject_better": 6
+        },
+        "other_pedestrian": {
+          "accept_better": 2,
+          "reject_better": 2,
+          "tradeoff": 1,
+          "equal": 2
+        },
+        "same_pedestrian": {
+          "tradeoff": 3,
+          "reject_better": 2,
+          "equal": 14,
+          "accept_better": 7,
+          "insufficient_followup": 1
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 65
+        }
+      },
+      "by_sequence": {
+        "uav0000086_00000_v": {
+          "insufficient_followup": 22,
+          "equal": 20,
+          "reject_better": 7,
+          "tradeoff": 4,
+          "accept_better": 6
+        },
+        "uav0000137_00458_v": {
+          "insufficient_followup": 47,
+          "equal": 8,
+          "reject_better": 3,
+          "accept_better": 3
+        }
+      }
+    },
+    "15": {
+      "outcomes": {
+        "insufficient_followup": 69,
+        "equal": 26,
+        "reject_better": 12,
+        "tradeoff": 5,
+        "accept_better": 8
+      },
+      "by_current_quality": {
+        "ignored_or_not_emitted": {
+          "insufficient_followup": 3
+        },
+        "no_pedestrian_match": {
+          "equal": 11,
+          "reject_better": 6,
+          "accept_better": 1
+        },
+        "other_pedestrian": {
+          "accept_better": 2,
+          "reject_better": 3,
+          "tradeoff": 1,
+          "equal": 1
+        },
+        "same_pedestrian": {
+          "reject_better": 3,
+          "tradeoff": 4,
+          "equal": 14,
+          "accept_better": 5,
+          "insufficient_followup": 1
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 65
+        }
+      },
+      "by_sequence": {
+        "uav0000086_00000_v": {
+          "insufficient_followup": 22,
+          "equal": 20,
+          "reject_better": 8,
+          "tradeoff": 5,
+          "accept_better": 4
+        },
+        "uav0000137_00458_v": {
+          "insufficient_followup": 47,
+          "equal": 6,
+          "reject_better": 4,
+          "accept_better": 4
+        }
+      }
+    },
+    "30": {
+      "outcomes": {
+        "insufficient_followup": 71,
+        "equal": 25,
+        "reject_better": 11,
+        "tradeoff": 5,
+        "accept_better": 8
+      },
+      "by_current_quality": {
+        "ignored_or_not_emitted": {
+          "insufficient_followup": 3
+        },
+        "no_pedestrian_match": {
+          "equal": 11,
+          "reject_better": 5,
+          "insufficient_followup": 1,
+          "accept_better": 1
+        },
+        "other_pedestrian": {
+          "accept_better": 2,
+          "reject_better": 3,
+          "tradeoff": 1,
+          "equal": 1
+        },
+        "same_pedestrian": {
+          "reject_better": 3,
+          "tradeoff": 4,
+          "equal": 13,
+          "accept_better": 5,
+          "insufficient_followup": 2
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 65
+        }
+      },
+      "by_sequence": {
+        "uav0000086_00000_v": {
+          "insufficient_followup": 23,
+          "equal": 20,
+          "reject_better": 7,
+          "tradeoff": 5,
+          "accept_better": 4
+        },
+        "uav0000137_00458_v": {
+          "insufficient_followup": 48,
+          "equal": 5,
+          "reject_better": 4,
+          "accept_better": 4
+        }
+      }
+    }
+  }
+}

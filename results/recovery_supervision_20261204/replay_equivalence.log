@@ -1,0 +1,122 @@
+uav0000137_00458_v: 233 frames, 61 activated recovery edges
+uav0000137_00458_v: verified cached-motion A, 61 counterfactuals complete
+{
+  "dataset": "/root/autodl-tmp/VisDrone2019-MOT-val",
+  "reference": "/root/autodl-tmp/results/val_960_bytetrack_gmc/h3_gmc",
+  "sequences": [
+    "uav0000137_00458_v"
+  ],
+  "verified_reference": true,
+  "verified_cached_replay": true,
+  "minimum_observable_anchor_frames": 3,
+  "windows_exclude_decision_frame": true,
+  "counterfactuals": 61,
+  "by_horizon": {
+    "5": {
+      "outcomes": {
+        "insufficient_followup": 47,
+        "equal": 8,
+        "reject_better": 3,
+        "accept_better": 3
+      },
+      "by_current_quality": {
+        "no_pedestrian_match": {
+          "reject_better": 3,
+          "equal": 2
+        },
+        "other_pedestrian": {
+          "equal": 2,
+          "accept_better": 1
+        },
+        "same_pedestrian": {
+          "equal": 4,
+          "accept_better": 2,
+          "insufficient_followup": 1
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 46
+        }
+      },
+      "by_sequence": {
+        "uav0000137_00458_v": {
+          "insufficient_followup": 47,
+          "equal": 8,
+          "reject_better": 3,
+          "accept_better": 3
+        }
+      }
+    },
+    "15": {
+      "outcomes": {
+        "insufficient_followup": 47,
+        "equal": 6,
+        "reject_better": 4,
+        "accept_better": 4
+      },
+      "by_current_quality": {
+        "no_pedestrian_match": {
+          "reject_better": 3,
+          "equal": 1,
+          "accept_better": 1
+        },
+        "other_pedestrian": {
+          "reject_better": 1,
+          "accept_better": 1,
+          "equal": 1
+        },
+        "same_pedestrian": {
+          "equal": 4,
+          "accept_better": 2,
+          "insufficient_followup": 1
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 46
+        }
+      },
+      "by_sequence": {
+        "uav0000137_00458_v": {
+          "insufficient_followup": 47,
+          "equal": 6,
+          "reject_better": 4,
+          "accept_better": 4
+        }
+      }
+    },
+    "30": {
+      "outcomes": {
+        "insufficient_followup": 48,
+        "equal": 5,
+        "reject_better": 4,
+        "accept_better": 4
+      },
+      "by_current_quality": {
+        "no_pedestrian_match": {
+          "reject_better": 3,
+          "equal": 1,
+          "accept_better": 1
+        },
+        "other_pedestrian": {
+          "reject_better": 1,
+          "accept_better": 1,
+          "equal": 1
+        },
+        "same_pedestrian": {
+          "equal": 3,
+          "accept_better": 2,
+          "insufficient_followup": 2
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 46
+        }
+      },
+      "by_sequence": {
+        "uav0000137_00458_v": {
+          "insufficient_followup": 48,
+          "equal": 5,
+          "reject_better": 4,
+          "accept_better": 4
+        }
+      }
+    }
+  }
+}

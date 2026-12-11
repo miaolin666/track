@@ -1,0 +1,535 @@
+uav0000013_00000_v: 269 frames, 17 activated recovery edges
+uav0000013_00000_v: verified cached-motion A, 17 counterfactuals complete
+uav0000020_00406_v: 501 frames, 23 activated recovery edges
+uav0000020_00406_v: verified cached-motion A, 23 counterfactuals complete
+uav0000071_03240_v: 181 frames, 16 activated recovery edges
+uav0000071_03240_v: verified cached-motion A, 16 counterfactuals complete
+uav0000072_05448_v: 217 frames, 60 activated recovery edges
+uav0000072_05448_v: verified cached-motion A, 60 counterfactuals complete
+uav0000084_00000_v: 516 frames, 190 activated recovery edges
+uav0000084_00000_v: verified cached-motion A, 190 counterfactuals complete
+uav0000124_00944_v: 398 frames, 24 activated recovery edges
+uav0000124_00944_v: verified cached-motion A, 24 counterfactuals complete
+uav0000244_01440_v: 721 frames, 16 activated recovery edges
+uav0000244_01440_v: verified cached-motion A, 16 counterfactuals complete
+uav0000308_00000_v: 230 frames, 48 activated recovery edges
+uav0000308_00000_v: verified cached-motion A, 48 counterfactuals complete
+uav0000366_00001_v: 296 frames, 62 activated recovery edges
+uav0000366_00001_v: verified cached-motion A, 62 counterfactuals complete
+uav0000079_00480_v: 361 frames, 79 activated recovery edges
+uav0000079_00480_v: verified cached-motion A, 79 counterfactuals complete
+uav0000138_00000_v: 213 frames, 203 activated recovery edges
+uav0000138_00000_v: verified cached-motion A, 203 counterfactuals complete
+uav0000295_02300_v: 346 frames, 44 activated recovery edges
+uav0000295_02300_v: verified cached-motion A, 44 counterfactuals complete
+uav0000363_00001_v: 462 frames, 35 activated recovery edges
+uav0000363_00001_v: verified cached-motion A, 35 counterfactuals complete
+{
+  "dataset": "/root/autodl-tmp/VisDrone2019-MOT-train",
+  "reference": null,
+  "sequences": [
+    "uav0000013_00000_v",
+    "uav0000020_00406_v",
+    "uav0000071_03240_v",
+    "uav0000072_05448_v",
+    "uav0000084_00000_v",
+    "uav0000124_00944_v",
+    "uav0000244_01440_v",
+    "uav0000308_00000_v",
+    "uav0000366_00001_v",
+    "uav0000079_00480_v",
+    "uav0000138_00000_v",
+    "uav0000295_02300_v",
+    "uav0000363_00001_v"
+  ],
+  "verified_reference": false,
+  "verified_cached_replay": true,
+  "minimum_observable_anchor_frames": 3,
+  "windows_exclude_decision_frame": true,
+  "counterfactuals": 817,
+  "by_horizon": {
+    "5": {
+      "outcomes": {
+        "insufficient_followup": 296,
+        "equal": 182,
+        "tradeoff": 74,
+        "reject_better": 158,
+        "accept_better": 107
+      },
+      "by_current_quality": {
+        "ignored_or_not_emitted": {
+          "insufficient_followup": 19
+        },
+        "no_pedestrian_match": {
+          "reject_better": 119,
+          "accept_better": 40,
+          "insufficient_followup": 29,
+          "equal": 85,
+          "tradeoff": 37
+        },
+        "other_pedestrian": {
+          "insufficient_followup": 9,
+          "equal": 23,
+          "reject_better": 26,
+          "tradeoff": 9,
+          "accept_better": 6
+        },
+        "same_pedestrian": {
+          "equal": 74,
+          "tradeoff": 28,
+          "accept_better": 61,
+          "reject_better": 13,
+          "insufficient_followup": 9
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 230
+        }
+      },
+      "by_sequence": {
+        "uav0000013_00000_v": {
+          "insufficient_followup": 8,
+          "equal": 5,
+          "tradeoff": 1,
+          "reject_better": 1,
+          "accept_better": 2
+        },
+        "uav0000020_00406_v": {
+          "accept_better": 2,
+          "equal": 8,
+          "insufficient_followup": 8,
+          "reject_better": 4,
+          "tradeoff": 1
+        },
+        "uav0000071_03240_v": {
+          "insufficient_followup": 11,
+          "accept_better": 1,
+          "equal": 4
+        },
+        "uav0000072_05448_v": {
+          "reject_better": 9,
+          "tradeoff": 6,
+          "equal": 12,
+          "insufficient_followup": 28,
+          "accept_better": 5
+        },
+        "uav0000084_00000_v": {
+          "tradeoff": 8,
+          "accept_better": 18,
+          "insufficient_followup": 87,
+          "reject_better": 41,
+          "equal": 36
+        },
+        "uav0000124_00944_v": {
+          "accept_better": 4,
+          "equal": 10,
+          "insufficient_followup": 5,
+          "reject_better": 4,
+          "tradeoff": 1
+        },
+        "uav0000244_01440_v": {
+          "equal": 6,
+          "accept_better": 3,
+          "reject_better": 1,
+          "insufficient_followup": 4,
+          "tradeoff": 2
+        },
+        "uav0000308_00000_v": {
+          "insufficient_followup": 14,
+          "accept_better": 5,
+          "tradeoff": 7,
+          "reject_better": 12,
+          "equal": 10
+        },
+        "uav0000366_00001_v": {
+          "insufficient_followup": 22,
+          "tradeoff": 8,
+          "accept_better": 8,
+          "reject_better": 13,
+          "equal": 11
+        },
+        "uav0000079_00480_v": {
+          "equal": 18,
+          "reject_better": 17,
+          "insufficient_followup": 15,
+          "tradeoff": 14,
+          "accept_better": 15
+        },
+        "uav0000138_00000_v": {
+          "tradeoff": 20,
+          "accept_better": 33,
+          "equal": 46,
+          "insufficient_followup": 60,
+          "reject_better": 44
+        },
+        "uav0000295_02300_v": {
+          "insufficient_followup": 24,
+          "reject_better": 3,
+          "equal": 10,
+          "accept_better": 7
+        },
+        "uav0000363_00001_v": {
+          "insufficient_followup": 10,
+          "reject_better": 9,
+          "tradeoff": 6,
+          "equal": 6,
+          "accept_better": 4
+        }
+      }
+    },
+    "15": {
+      "outcomes": {
+        "insufficient_followup": 316,
+        "equal": 151,
+        "tradeoff": 95,
+        "reject_better": 148,
+        "accept_better": 107
+      },
+      "by_current_quality": {
+        "ignored_or_not_emitted": {
+          "insufficient_followup": 19
+        },
+        "no_pedestrian_match": {
+          "reject_better": 110,
+          "accept_better": 45,
+          "insufficient_followup": 37,
+          "equal": 63,
+          "tradeoff": 55
+        },
+        "other_pedestrian": {
+          "insufficient_followup": 15,
+          "equal": 19,
+          "reject_better": 21,
+          "tradeoff": 10,
+          "accept_better": 8
+        },
+        "same_pedestrian": {
+          "equal": 69,
+          "tradeoff": 30,
+          "accept_better": 54,
+          "insufficient_followup": 15,
+          "reject_better": 17
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 230
+        }
+      },
+      "by_sequence": {
+        "uav0000013_00000_v": {
+          "insufficient_followup": 9,
+          "equal": 4,
+          "tradeoff": 1,
+          "reject_better": 1,
+          "accept_better": 2
+        },
+        "uav0000020_00406_v": {
+          "accept_better": 3,
+          "equal": 7,
+          "insufficient_followup": 8,
+          "tradeoff": 2,
+          "reject_better": 3
+        },
+        "uav0000071_03240_v": {
+          "insufficient_followup": 11,
+          "reject_better": 1,
+          "equal": 4
+        },
+        "uav0000072_05448_v": {
+          "reject_better": 10,
+          "tradeoff": 5,
+          "equal": 10,
+          "insufficient_followup": 29,
+          "accept_better": 6
+        },
+        "uav0000084_00000_v": {
+          "tradeoff": 15,
+          "accept_better": 18,
+          "insufficient_followup": 91,
+          "reject_better": 35,
+          "equal": 31
+        },
+        "uav0000124_00944_v": {
+          "accept_better": 3,
+          "equal": 10,
+          "insufficient_followup": 5,
+          "reject_better": 4,
+          "tradeoff": 2
+        },
+        "uav0000244_01440_v": {
+          "equal": 6,
+          "accept_better": 2,
+          "reject_better": 1,
+          "insufficient_followup": 5,
+          "tradeoff": 2
+        },
+        "uav0000308_00000_v": {
+          "insufficient_followup": 18,
+          "accept_better": 4,
+          "tradeoff": 8,
+          "reject_better": 10,
+          "equal": 8
+        },
+        "uav0000366_00001_v": {
+          "insufficient_followup": 22,
+          "tradeoff": 8,
+          "accept_better": 7,
+          "reject_better": 13,
+          "equal": 12
+        },
+        "uav0000079_00480_v": {
+          "reject_better": 15,
+          "equal": 14,
+          "insufficient_followup": 16,
+          "tradeoff": 17,
+          "accept_better": 17
+        },
+        "uav0000138_00000_v": {
+          "reject_better": 43,
+          "accept_better": 32,
+          "equal": 32,
+          "insufficient_followup": 68,
+          "tradeoff": 28
+        },
+        "uav0000295_02300_v": {
+          "insufficient_followup": 24,
+          "reject_better": 3,
+          "equal": 7,
+          "accept_better": 8,
+          "tradeoff": 2
+        },
+        "uav0000363_00001_v": {
+          "insufficient_followup": 10,
+          "reject_better": 9,
+          "tradeoff": 5,
+          "equal": 6,
+          "accept_better": 5
+        }
+      }
+    },
+    "30": {
+      "outcomes": {
+        "insufficient_followup": 342,
+        "equal": 143,
+        "tradeoff": 110,
+        "reject_better": 132,
+        "accept_better": 90
+      },
+      "by_current_quality": {
+        "ignored_or_not_emitted": {
+          "insufficient_followup": 19
+        },
+        "no_pedestrian_match": {
+          "reject_better": 95,
+          "accept_better": 44,
+          "insufficient_followup": 47,
+          "equal": 61,
+          "tradeoff": 63
+        },
+        "other_pedestrian": {
+          "insufficient_followup": 19,
+          "equal": 19,
+          "reject_better": 22,
+          "tradeoff": 10,
+          "accept_better": 3
+        },
+        "same_pedestrian": {
+          "equal": 63,
+          "tradeoff": 37,
+          "accept_better": 43,
+          "insufficient_followup": 27,
+          "reject_better": 15
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 230
+        }
+      },
+      "by_sequence": {
+        "uav0000013_00000_v": {
+          "insufficient_followup": 9,
+          "equal": 4,
+          "tradeoff": 1,
+          "reject_better": 1,
+          "accept_better": 2
+        },
+        "uav0000020_00406_v": {
+          "accept_better": 3,
+          "equal": 7,
+          "insufficient_followup": 8,
+          "tradeoff": 2,
+          "reject_better": 3
+        },
+        "uav0000071_03240_v": {
+          "insufficient_followup": 11,
+          "reject_better": 1,
+          "equal": 4
+        },
+        "uav0000072_05448_v": {
+          "tradeoff": 7,
+          "equal": 7,
+          "reject_better": 6,
+          "insufficient_followup": 36,
+          "accept_better": 4
+        },
+        "uav0000084_00000_v": {
+          "tradeoff": 16,
+          "accept_better": 15,
+          "insufficient_followup": 94,
+          "equal": 31,
+          "reject_better": 34
+        },
+        "uav0000124_00944_v": {
+          "accept_better": 3,
+          "equal": 9,
+          "insufficient_followup": 6,
+          "reject_better": 3,
+          "tradeoff": 3
+        },
+        "uav0000244_01440_v": {
+          "equal": 6,
+          "accept_better": 2,
+          "reject_better": 1,
+          "insufficient_followup": 5,
+          "tradeoff": 2
+        },
+        "uav0000308_00000_v": {
+          "insufficient_followup": 22,
+          "accept_better": 5,
+          "tradeoff": 7,
+          "reject_better": 8,
+          "equal": 6
+        },
+        "uav0000366_00001_v": {
+          "insufficient_followup": 23,
+          "tradeoff": 10,
+          "accept_better": 6,
+          "reject_better": 12,
+          "equal": 11
+        },
+        "uav0000079_00480_v": {
+          "reject_better": 16,
+          "equal": 14,
+          "insufficient_followup": 16,
+          "tradeoff": 19,
+          "accept_better": 14
+        },
+        "uav0000138_00000_v": {
+          "reject_better": 34,
+          "tradeoff": 36,
+          "equal": 31,
+          "insufficient_followup": 76,
+          "accept_better": 26
+        },
+        "uav0000295_02300_v": {
+          "insufficient_followup": 26,
+          "reject_better": 4,
+          "equal": 7,
+          "accept_better": 5,
+          "tradeoff": 2
+        },
+        "uav0000363_00001_v": {
+          "insufficient_followup": 10,
+          "reject_better": 9,
+          "tradeoff": 5,
+          "equal": 6,
+          "accept_better": 5
+        }
+      }
+    }
+  }
+}
+{
+  "split": {
+    "fit": [
+      "uav0000013_00000_v",
+      "uav0000020_00406_v",
+      "uav0000071_03240_v",
+      "uav0000072_05448_v",
+      "uav0000084_00000_v",
+      "uav0000124_00944_v",
+      "uav0000244_01440_v",
+      "uav0000308_00000_v",
+      "uav0000366_00001_v"
+    ],
+    "holdout": [
+      "uav0000079_00480_v",
+      "uav0000138_00000_v",
+      "uav0000295_02300_v",
+      "uav0000363_00001_v"
+    ]
+  },
+  "features": [
+    "lost_age",
+    "history",
+    "score",
+    "original_cost",
+    "center_distance",
+    "size_ratio"
+  ],
+  "horizon": 15,
+  "training_sample": "shared_pareto_events",
+  "threshold_calibration": "match_age5_acceptance_count_on_fit",
+  "rank_comparison": "holdout ranking only, with expected retention at least 80%",
+  "fit": {
+    "candidates": 456,
+    "eligible": 123,
+    "current_positive": 35,
+    "future_positive": 45,
+    "eligible_by_video": {
+      "uav0000013_00000_v": 3,
+      "uav0000020_00406_v": 6,
+      "uav0000071_03240_v": 1,
+      "uav0000072_05448_v": 16,
+      "uav0000084_00000_v": 53,
+      "uav0000124_00944_v": 7,
+      "uav0000244_01440_v": 3,
+      "uav0000308_00000_v": 14,
+      "uav0000366_00001_v": 20
+    }
+  },
+  "holdout": {
+    "candidates": 361,
+    "eligible": 132,
+    "current_positive": 36,
+    "future_positive": 62,
+    "eligible_by_video": {
+      "uav0000079_00480_v": 32,
+      "uav0000138_00000_v": 75,
+      "uav0000295_02300_v": 11,
+      "uav0000363_00001_v": 14
+    }
+  },
+  "fit_age5_keep_count": 61,
+  "holdout_comparison": {
+    "all_h3": {
+      "accepted": 132,
+      "beneficial_accepted": 62,
+      "harmful_accepted": 70
+    },
+    "age5": {
+      "accepted": 74,
+      "beneficial_accepted": 40,
+      "harmful_accepted": 34
+    },
+    "frame_supervision": {
+      "accepted": 74,
+      "beneficial_accepted": 44,
+      "harmful_accepted": 30,
+      "roc_auc": 0.6901,
+      "at_80pct_benefit": {
+        "accepted": 87,
+        "beneficial_accepted": 50,
+        "harmful_accepted": 37
+      }
+    },
+    "future_supervision": {
+      "accepted": 69,
+      "beneficial_accepted": 43,
+      "harmful_accepted": 26,
+      "roc_auc": 0.6931,
+      "at_80pct_benefit": {
+        "accepted": 90,
+        "beneficial_accepted": 50,
+        "harmful_accepted": 40
+      }
+    }
+  }
+}
