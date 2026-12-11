@@ -1,0 +1,16 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+uav0000182_00000_v: 363 frames, baseline reproduced, low edges=9, stitch edges=1/1
+uav0000137_00458_v: 233 frames, baseline reproduced, low edges=92, stitch edges=0/1
+uav0000086_00000_v: 464 frames, baseline reproduced, low edges=144, stitch edges=10/5
+uav0000305_00000_v: 184 frames, baseline reproduced, low edges=7, stitch edges=0/0
+uav0000117_02622_v: 349 frames, baseline reproduced, low edges=74, stitch edges=9/8
+uav0000339_00001_v: 275 frames, baseline reproduced, low edges=17, stitch edges=1/2
+uav0000268_05773_v: 978 frames, baseline reproduced, low edges=2, stitch edges=0/0
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+gmc {'HOTA': 38.698, 'DetA': 32.008, 'AssA': 46.943, 'IDF1': 48.96, 'MOTA': 32.857, 'IDSW': 165, 'FP': 4630, 'FN': 16962, 'MOTP': 73.254, 'TP': 15442} same_id 32 extra_ids 165 edges {}
+low_bridge {'HOTA': 38.465, 'DetA': 32.367, 'AssA': 45.875, 'IDF1': 48.035, 'MOTA': 32.604, 'IDSW': 170, 'FP': 5030, 'FN': 16639, 'MOTP': 73.141, 'TP': 15765} same_id 33 extra_ids 163 edges {'unmatched_to_gt': 139, 'ignored_in_evaluation': 96, 'same_gt': 102, 'unknown_previous_gt': 1, 'different_gt': 7}
+stitch {'HOTA': 39.029, 'DetA': 31.997, 'AssA': 47.749, 'IDF1': 49.764, 'MOTA': 32.876, 'IDSW': 159, 'FP': 4630, 'FN': 16962, 'MOTP': 73.254, 'TP': 15442} same_id 32 extra_ids 156 edges {'unknown_endpoint_gt': 14, 'different_gt': 1, 'same_gt': 6}
+low_bridge_stitch {'HOTA': 39.104, 'DetA': 32.361, 'AssA': 47.402, 'IDF1': 49.384, 'MOTA': 32.626, 'IDSW': 163, 'FP': 5030, 'FN': 16639, 'MOTP': 73.141, 'TP': 15765} same_id 33 extra_ids 154 edges {'different_gt': 1, 'unknown_endpoint_gt': 9, 'same_gt': 7}

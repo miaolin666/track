@@ -1,0 +1,590 @@
+{
+  "dataset": "/root/autodl-tmp/VisDrone2019-MOT-test-dev",
+  "tracker": {
+    "implementation": "/root/autodl-tmp/code/ultralytics/trackers/byte_tracker.py",
+    "frame_rate_arg": 30,
+    "tracker_type": "bytetrack",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true
+  },
+  "weights_sha256": "a6172af6e640082005a5a730cfdd3e187fe50902f2f628244130bb3a8728cc71",
+  "settings": {
+    "ocm_delta_t": 3,
+    "ocm_weight": 0.2,
+    "buffer": 0.1,
+    "lost_buffer": null
+  },
+  "profiles": {
+    "gmc": {
+      "modules": "gmc",
+      "settings": {
+        "ocm_delta_t": 3,
+        "ocm_weight": 0.2,
+        "buffer": 0.1,
+        "lost_buffer": null
+      }
+    },
+    "B015": {
+      "modules": "B",
+      "settings": {
+        "ocm_delta_t": 3,
+        "ocm_weight": 0.2,
+        "buffer": 0.15,
+        "lost_buffer": null
+      }
+    }
+  },
+  "supported_events": 203,
+  "variants": {
+    "gmc": {
+      "combined": {
+        "HOTA": 27.739,
+        "DetA": 22.852,
+        "AssA": 34.355,
+        "IDF1": 33.915,
+        "MOTA": 17.521,
+        "IDSW": 967,
+        "FP": 16353,
+        "FN": 70259,
+        "MOTP": 70.039,
+        "TP": 35925
+      },
+      "per_sequence": {
+        "uav0000009_03358_v": {
+          "HOTA": 15.177,
+          "DetA": 11.343,
+          "AssA": 20.589,
+          "IDF1": 16.417,
+          "MOTA": 7.78,
+          "IDSW": 35,
+          "FP": 263,
+          "FN": 3329,
+          "MOTP": 66.511,
+          "TP": 604,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000073_00600_v": {
+          "HOTA": 30.126,
+          "DetA": 27.214,
+          "AssA": 33.689,
+          "IDF1": 39.715,
+          "MOTA": 26.97,
+          "IDSW": 111,
+          "FP": 1561,
+          "FN": 8512,
+          "MOTP": 73.022,
+          "TP": 5433,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000073_04464_v": {
+          "HOTA": 25.307,
+          "DetA": 16.47,
+          "AssA": 39.945,
+          "IDF1": 28.259,
+          "MOTA": 15.768,
+          "IDSW": 113,
+          "FP": 2034,
+          "FN": 26326,
+          "MOTP": 71.292,
+          "TP": 7477,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000077_00720_v": {
+          "HOTA": 25.384,
+          "DetA": 21.495,
+          "AssA": 30.01,
+          "IDF1": 40.086,
+          "MOTA": 25.187,
+          "IDSW": 2,
+          "FP": 29,
+          "FN": 768,
+          "MOTP": 76.856,
+          "TP": 300,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000088_00290_v": {
+          "HOTA": 32.353,
+          "DetA": 38.676,
+          "AssA": 27.676,
+          "IDF1": 37.783,
+          "MOTA": 28.46,
+          "IDSW": 408,
+          "FP": 5255,
+          "FN": 4980,
+          "MOTP": 69.086,
+          "TP": 9897,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000119_02301_v": {
+          "HOTA": 26.086,
+          "DetA": 21.579,
+          "AssA": 31.663,
+          "IDF1": 33.557,
+          "MOTA": 21.678,
+          "IDSW": 1,
+          "FP": 86,
+          "FN": 473,
+          "MOTP": 69.697,
+          "TP": 242,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000120_04775_v": {
+          "HOTA": 25.251,
+          "DetA": 20.286,
+          "AssA": 31.924,
+          "IDF1": 34.052,
+          "MOTA": 14.491,
+          "IDSW": 86,
+          "FP": 2391,
+          "FN": 10039,
+          "MOTP": 68.827,
+          "TP": 4598,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000161_00000_v": {
+          "HOTA": 3.544,
+          "DetA": 1.609,
+          "AssA": 7.881,
+          "IDF1": 4.046,
+          "MOTA": -7.546,
+          "IDSW": 3,
+          "FP": 243,
+          "FN": 2405,
+          "MOTP": 62.428,
+          "TP": 60,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000188_00000_v": {
+          "HOTA": 7.649,
+          "DetA": 3.356,
+          "AssA": 17.471,
+          "IDF1": 5.851,
+          "MOTA": -10.387,
+          "IDSW": 1,
+          "FP": 245,
+          "FN": 1465,
+          "MOTP": 62.48,
+          "TP": 85,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000201_00000_v": {
+          "HOTA": 4.171,
+          "DetA": 3.42,
+          "AssA": 5.312,
+          "IDF1": 4.923,
+          "MOTA": -19.401,
+          "IDSW": 3,
+          "FP": 334,
+          "FN": 1257,
+          "MOTP": 60.793,
+          "TP": 78,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000249_00001_v": {
+          "HOTA": 17.813,
+          "DetA": 8.308,
+          "AssA": 38.546,
+          "IDF1": 18.107,
+          "MOTA": -13.628,
+          "IDSW": 1,
+          "FP": 139,
+          "FN": 452,
+          "MOTP": 66.427,
+          "TP": 69,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000249_02688_v": {
+          "HOTA": 0.0,
+          "DetA": 0.0,
+          "AssA": 0.0,
+          "IDF1": 0.0,
+          "MOTA": -4.135,
+          "IDSW": 0,
+          "FP": 11,
+          "FN": 266,
+          "MOTP": 0.0,
+          "TP": 0,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000297_00000_v": {
+          "HOTA": 29.034,
+          "DetA": 24.744,
+          "AssA": 34.359,
+          "IDF1": 38.335,
+          "MOTA": 17.651,
+          "IDSW": 44,
+          "FP": 571,
+          "FN": 2035,
+          "MOTP": 72.556,
+          "TP": 1183,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000297_02761_v": {
+          "HOTA": 37.222,
+          "DetA": 31.427,
+          "AssA": 44.726,
+          "IDF1": 49.885,
+          "MOTA": 21.865,
+          "IDSW": 123,
+          "FP": 2470,
+          "FN": 5065,
+          "MOTP": 68.563,
+          "TP": 4736,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000306_00230_v": {
+          "HOTA": 22.77,
+          "DetA": 17.922,
+          "AssA": 29.296,
+          "IDF1": 33.333,
+          "MOTA": 10.79,
+          "IDSW": 33,
+          "FP": 527,
+          "FN": 2309,
+          "MOTP": 64.924,
+          "TP": 907,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000355_00001_v": {
+          "HOTA": 18.754,
+          "DetA": 20.265,
+          "AssA": 17.521,
+          "IDF1": 31.462,
+          "MOTA": 9.353,
+          "IDSW": 3,
+          "FP": 175,
+          "FN": 578,
+          "MOTP": 71.31,
+          "TP": 256,
+          "same_frame_edge_changes": {}
+        },
+        "uav0000370_00001_v": {
+          "HOTA": 0.0,
+          "DetA": 0.0,
+          "AssA": 0.0,
+          "IDF1": 0.0,
+          "MOTA": 0.0,
+          "IDSW": 0,
+          "FP": 19,
+          "FN": 0,
+          "MOTP": 0.0,
+          "TP": 0,
+          "same_frame_edge_changes": {}
+        }
+      },
+      "same_frame_edge_changes": {},
+      "supported_event_outcomes": {
+        "no_track_before": 42,
+        "switched_id": 52,
+        "same_id": 89,
+        "no_track_after": 20
+      },
+      "new_same_id": 0,
+      "lost_same_id": 0
+    },
+    "B015": {
+      "combined": {
+        "HOTA": 28.261,
+        "DetA": 22.997,
+        "AssA": 35.492,
+        "IDF1": 34.756,
+        "MOTA": 17.27,
+        "IDSW": 912,
+        "FP": 17076,
+        "FN": 69858,
+        "MOTP": 69.977,
+        "TP": 36326
+      },
+      "per_sequence": {
+        "uav0000009_03358_v": {
+          "HOTA": 15.184,
+          "DetA": 11.962,
+          "AssA": 19.522,
+          "IDF1": 16.402,
+          "MOTA": 7.78,
+          "IDSW": 38,
+          "FP": 288,
+          "FN": 3301,
+          "MOTP": 66.316,
+          "TP": 632,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 123,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000073_00600_v": {
+          "HOTA": 31.2,
+          "DetA": 27.181,
+          "AssA": 36.137,
+          "IDF1": 41.013,
+          "MOTA": 26.619,
+          "IDSW": 107,
+          "FP": 1683,
+          "FN": 8443,
+          "MOTP": 72.923,
+          "TP": 5502,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 780,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000073_04464_v": {
+          "HOTA": 25.859,
+          "DetA": 16.53,
+          "AssA": 41.849,
+          "IDF1": 29.06,
+          "MOTA": 15.818,
+          "IDSW": 119,
+          "FP": 2072,
+          "FN": 26265,
+          "MOTP": 71.177,
+          "TP": 7538,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 821,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000077_00720_v": {
+          "HOTA": 24.952,
+          "DetA": 20.779,
+          "AssA": 30.001,
+          "IDF1": 38.611,
+          "MOTA": 21.536,
+          "IDSW": 2,
+          "FP": 70,
+          "FN": 766,
+          "MOTP": 76.583,
+          "TP": 302,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 89,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000088_00290_v": {
+          "HOTA": 33.272,
+          "DetA": 38.531,
+          "AssA": 29.316,
+          "IDF1": 38.932,
+          "MOTA": 27.223,
+          "IDSW": 366,
+          "FP": 5521,
+          "FN": 4940,
+          "MOTP": 69.124,
+          "TP": 9937,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 3015,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000119_02301_v": {
+          "HOTA": 26.086,
+          "DetA": 21.579,
+          "AssA": 31.663,
+          "IDF1": 33.557,
+          "MOTA": 21.678,
+          "IDSW": 1,
+          "FP": 86,
+          "FN": 473,
+          "MOTP": 69.697,
+          "TP": 242,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 9,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000120_04775_v": {
+          "HOTA": 26.093,
+          "DetA": 20.527,
+          "AssA": 33.685,
+          "IDF1": 35.461,
+          "MOTA": 14.901,
+          "IDSW": 80,
+          "FP": 2394,
+          "FN": 9982,
+          "MOTP": 68.786,
+          "TP": 4655,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 394,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000161_00000_v": {
+          "HOTA": 3.636,
+          "DetA": 1.815,
+          "AssA": 7.34,
+          "IDF1": 4.024,
+          "MOTA": -7.465,
+          "IDSW": 2,
+          "FP": 250,
+          "FN": 2397,
+          "MOTP": 62.62,
+          "TP": 68,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 18,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000188_00000_v": {
+          "HOTA": 13.291,
+          "DetA": 4.365,
+          "AssA": 40.555,
+          "IDF1": 11.414,
+          "MOTA": -9.161,
+          "IDSW": 0,
+          "FP": 251,
+          "FN": 1441,
+          "MOTP": 63.614,
+          "TP": 109,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 5,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000201_00000_v": {
+          "HOTA": 5.902,
+          "DetA": 3.944,
+          "AssA": 9.011,
+          "IDF1": 8.794,
+          "MOTA": -18.951,
+          "IDSW": 2,
+          "FP": 345,
+          "FN": 1241,
+          "MOTP": 61.083,
+          "TP": 94,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 17,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000249_00001_v": {
+          "HOTA": 18.287,
+          "DetA": 8.511,
+          "AssA": 39.62,
+          "IDF1": 19.645,
+          "MOTA": -13.052,
+          "IDSW": 0,
+          "FP": 140,
+          "FN": 449,
+          "MOTP": 65.637,
+          "TP": 72,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 6,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000249_02688_v": {
+          "HOTA": 0.0,
+          "DetA": 0.0,
+          "AssA": 0.0,
+          "IDF1": 0.0,
+          "MOTA": -4.135,
+          "IDSW": 0,
+          "FP": 11,
+          "FN": 266,
+          "MOTP": 0.0,
+          "TP": 0,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 0,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000297_00000_v": {
+          "HOTA": 29.753,
+          "DetA": 25.162,
+          "AssA": 35.422,
+          "IDF1": 39.936,
+          "MOTA": 18.117,
+          "IDSW": 46,
+          "FP": 583,
+          "FN": 2006,
+          "MOTP": 72.399,
+          "TP": 1212,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 227,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000297_02761_v": {
+          "HOTA": 35.7,
+          "DetA": 31.535,
+          "AssA": 41.137,
+          "IDF1": 47.607,
+          "MOTA": 20.875,
+          "IDSW": 119,
+          "FP": 2604,
+          "FN": 5032,
+          "MOTP": 68.507,
+          "TP": 4769,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 1259,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000306_00230_v": {
+          "HOTA": 23.9,
+          "DetA": 18.642,
+          "AssA": 30.997,
+          "IDF1": 35.908,
+          "MOTA": 10.976,
+          "IDSW": 27,
+          "FP": 558,
+          "FN": 2278,
+          "MOTP": 64.848,
+          "TP": 938,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 97,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000355_00001_v": {
+          "HOTA": 23.292,
+          "DetA": 20.759,
+          "AssA": 26.16,
+          "IDF1": 37.335,
+          "MOTA": 6.235,
+          "IDSW": 3,
+          "FP": 201,
+          "FN": 578,
+          "MOTP": 71.395,
+          "TP": 256,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 13,
+            "removed_geometric_edges": 0
+          }
+        },
+        "uav0000370_00001_v": {
+          "HOTA": 0.0,
+          "DetA": 0.0,
+          "AssA": 0.0,
+          "IDF1": 0.0,
+          "MOTA": 0.0,
+          "IDSW": 0,
+          "FP": 19,
+          "FN": 0,
+          "MOTP": 0.0,
+          "TP": 0,
+          "same_frame_edge_changes": {
+            "added_geometric_edges": 0,
+            "removed_geometric_edges": 0
+          }
+        }
+      },
+      "same_frame_edge_changes": {
+        "added_geometric_edges": 6873,
+        "removed_geometric_edges": 0
+      },
+      "supported_event_outcomes": {
+        "no_track_before": 38,
+        "same_id": 89,
+        "switched_id": 56,
+        "no_track_after": 20
+      },
+      "new_same_id": 6,
+      "lost_same_id": 6
+    }
+  }
+}

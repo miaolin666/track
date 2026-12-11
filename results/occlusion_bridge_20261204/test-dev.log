@@ -1,0 +1,27 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+uav0000009_03358_v: 219 frames, baseline reproduced, low edges=14, stitch edges=2/0
+uav0000088_00290_v: 296 frames, baseline reproduced, low edges=375, stitch edges=34/35
+uav0000119_02301_v: 179 frames, baseline reproduced, low edges=5, stitch edges=0/0
+uav0000073_00600_v: 328 frames, baseline reproduced, low edges=173, stitch edges=10/9
+uav0000161_00000_v: 308 frames, baseline reproduced, low edges=30, stitch edges=0/0
+uav0000073_04464_v: 312 frames, baseline reproduced, low edges=176, stitch edges=10/6
+uav0000188_00000_v: 260 frames, baseline reproduced, low edges=13, stitch edges=1/1
+uav0000077_00720_v: 780 frames, baseline reproduced, low edges=4, stitch edges=1/1
+uav0000249_02688_v: 244 frames, baseline reproduced, low edges=0, stitch edges=0/0
+uav0000297_00000_v: 146 frames, baseline reproduced, low edges=42, stitch edges=9/8
+uav0000249_00001_v: 360 frames, baseline reproduced, low edges=1, stitch edges=0/0
+uav0000201_00000_v: 677 frames, baseline reproduced, low edges=5, stitch edges=0/0
+uav0000306_00230_v: 420 frames, baseline reproduced, low edges=29, stitch edges=0/0
+uav0000120_04775_v: 1000 frames, baseline reproduced, low edges=192, stitch edges=12/10
+uav0000297_02761_v: 373 frames, baseline reproduced, low edges=333, stitch edges=21/18
+uav0000370_00001_v: 265 frames, baseline reproduced, low edges=0, stitch edges=0/0
+uav0000355_00001_v: 468 frames, baseline reproduced, low edges=9, stitch edges=0/0
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+gmc {'HOTA': 27.739, 'DetA': 22.852, 'AssA': 34.355, 'IDF1': 33.915, 'MOTA': 17.521, 'IDSW': 967, 'FP': 16353, 'FN': 70259, 'MOTP': 70.039, 'TP': 35925} same_id 89 extra_ids 867 edges {}
+low_bridge {'HOTA': 27.775, 'DetA': 23.267, 'AssA': 33.859, 'IDF1': 33.886, 'MOTA': 16.904, 'IDSW': 1001, 'FP': 18009, 'FN': 69225, 'MOTP': 69.904, 'TP': 36959} same_id 85 extra_ids 883 edges {'unmatched_to_gt': 572, 'different_gt': 36, 'same_gt': 377, 'ignored_in_evaluation': 407, 'unknown_previous_gt': 8, 'not_emitted': 1}
+stitch {'HOTA': 27.842, 'DetA': 22.836, 'AssA': 34.614, 'IDF1': 34.131, 'MOTA': 17.538, 'IDSW': 949, 'FP': 16353, 'FN': 70259, 'MOTP': 70.039, 'TP': 35925} same_id 89 extra_ids 840 edges {'same_gt': 7, 'unknown_endpoint_gt': 90, 'different_gt': 3}
+low_bridge_stitch {'HOTA': 27.871, 'DetA': 23.243, 'AssA': 34.114, 'IDF1': 34.119, 'MOTA': 16.916, 'IDSW': 988, 'FP': 18009, 'FN': 69225, 'MOTP': 69.904, 'TP': 36959} same_id 85 extra_ids 857 edges {'unknown_endpoint_gt': 81, 'same_gt': 5, 'different_gt': 2}
