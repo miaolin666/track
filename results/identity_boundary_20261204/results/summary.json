@@ -1,0 +1,576 @@
+{
+  "normalizers_from_val_negatives": {
+    "motion_error": 0.06619234095422304,
+    "size_change": 0.0803687671533025,
+    "appearance_change": 0.033981263637542725
+  },
+  "nominal_val_fpr": 0.005,
+  "splits": {
+    "val": {
+      "comparable_boundaries": 13589,
+      "different_gt": 48,
+      "all_labeled_different_gt": 48,
+      "metrics": {
+        "motion_error": {
+          "auc": 0.7302774905841518,
+          "true_positives": 3,
+          "false_positives": 67,
+          "recall": 0.0625,
+          "precision": 0.04285714285714286,
+          "false_positive_rate": 0.00494793589838269
+        },
+        "size_change": {
+          "auc": 0.6477826600694188,
+          "true_positives": 1,
+          "false_positives": 67,
+          "recall": 0.020833333333333332,
+          "precision": 0.014705882352941176,
+          "false_positive_rate": 0.00494793589838269
+        },
+        "appearance_change": {
+          "auc": 0.5132598835634985,
+          "true_positives": 0,
+          "false_positives": 67,
+          "recall": 0.0,
+          "precision": 0.0,
+          "false_positive_rate": 0.00494793589838269
+        },
+        "geometry": {
+          "auc": 0.7465259828176156,
+          "true_positives": 2,
+          "false_positives": 67,
+          "recall": 0.041666666666666664,
+          "precision": 0.028985507246376812,
+          "false_positive_rate": 0.00494793589838269
+        },
+        "geometry_appearance": {
+          "auc": 0.723507926544076,
+          "true_positives": 2,
+          "false_positives": 67,
+          "recall": 0.041666666666666664,
+          "precision": 0.028985507246376812,
+          "false_positive_rate": 0.00494793589838269
+        }
+      },
+      "target_switches": 10,
+      "target_switches_with_nearby_confirmed_cross_person_boundary": 2,
+      "target_switch_details": [
+        {
+          "sequence": "uav0000086_00000_v",
+          "gt_id": 13,
+          "first_switch_frame": 27,
+          "old_track_to_different_gt": [
+            27
+          ],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000086_00000_v",
+          "gt_id": 13,
+          "first_switch_frame": 358,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": [
+            358,
+            363
+          ]
+        },
+        {
+          "sequence": "uav0000086_00000_v",
+          "gt_id": 14,
+          "first_switch_frame": 339,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000086_00000_v",
+          "gt_id": 15,
+          "first_switch_frame": 134,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000086_00000_v",
+          "gt_id": 17,
+          "first_switch_frame": 118,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000086_00000_v",
+          "gt_id": 17,
+          "first_switch_frame": 241,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000086_00000_v",
+          "gt_id": 17,
+          "first_switch_frame": 302,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000086_00000_v",
+          "gt_id": 59,
+          "first_switch_frame": 398,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000086_00000_v",
+          "gt_id": 72,
+          "first_switch_frame": 430,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000339_00001_v",
+          "gt_id": 40,
+          "first_switch_frame": 131,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        }
+      ]
+    },
+    "test-dev": {
+      "comparable_boundaries": 28409,
+      "different_gt": 185,
+      "all_labeled_different_gt": 185,
+      "metrics": {
+        "motion_error": {
+          "auc": 0.672340963412392,
+          "true_positives": 28,
+          "false_positives": 334,
+          "recall": 0.15135135135135136,
+          "precision": 0.07734806629834254,
+          "false_positive_rate": 0.01183390022675737
+        },
+        "size_change": {
+          "auc": 0.6242345023595024,
+          "true_positives": 3,
+          "false_positives": 184,
+          "recall": 0.016216216216216217,
+          "precision": 0.016042780748663103,
+          "false_positive_rate": 0.006519274376417234
+        },
+        "appearance_change": {
+          "auc": 0.6213293650793651,
+          "true_positives": 1,
+          "false_positives": 56,
+          "recall": 0.005405405405405406,
+          "precision": 0.017543859649122806,
+          "false_positive_rate": 0.001984126984126984
+        },
+        "geometry": {
+          "auc": 0.6823071796286082,
+          "true_positives": 16,
+          "false_positives": 225,
+          "recall": 0.08648648648648649,
+          "precision": 0.06639004149377593,
+          "false_positive_rate": 0.007971938775510204
+        },
+        "geometry_appearance": {
+          "auc": 0.6751206563706563,
+          "true_positives": 6,
+          "false_positives": 141,
+          "recall": 0.032432432432432434,
+          "precision": 0.04081632653061224,
+          "false_positive_rate": 0.004995748299319728
+        }
+      },
+      "target_switches": 52,
+      "target_switches_with_nearby_confirmed_cross_person_boundary": 9,
+      "target_switch_details": [
+        {
+          "sequence": "uav0000073_00600_v",
+          "gt_id": 9,
+          "first_switch_frame": 107,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 3,
+          "first_switch_frame": 197,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 4,
+          "first_switch_frame": 130,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 18,
+          "first_switch_frame": 245,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 21,
+          "first_switch_frame": 202,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 44,
+          "first_switch_frame": 45,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 55,
+          "first_switch_frame": 169,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 105,
+          "first_switch_frame": 146,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 107,
+          "first_switch_frame": 109,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 108,
+          "first_switch_frame": 145,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 118,
+          "first_switch_frame": 136,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 121,
+          "first_switch_frame": 195,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 158,
+          "first_switch_frame": 51,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 158,
+          "first_switch_frame": 227,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000073_04464_v",
+          "gt_id": 158,
+          "first_switch_frame": 275,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 0,
+          "first_switch_frame": 87,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 2,
+          "first_switch_frame": 203,
+          "old_track_to_different_gt": [
+            201
+          ],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 3,
+          "first_switch_frame": 106,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 6,
+          "first_switch_frame": 206,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 7,
+          "first_switch_frame": 31,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": [
+            31
+          ]
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 7,
+          "first_switch_frame": 131,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 8,
+          "first_switch_frame": 210,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 9,
+          "first_switch_frame": 95,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 9,
+          "first_switch_frame": 217,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 14,
+          "first_switch_frame": 125,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 17,
+          "first_switch_frame": 144,
+          "old_track_to_different_gt": [
+            138
+          ],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 18,
+          "first_switch_frame": 48,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 18,
+          "first_switch_frame": 112,
+          "old_track_to_different_gt": [
+            109
+          ],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 20,
+          "first_switch_frame": 120,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 22,
+          "first_switch_frame": 138,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": [
+            138
+          ]
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 25,
+          "first_switch_frame": 48,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 25,
+          "first_switch_frame": 152,
+          "old_track_to_different_gt": [
+            150
+          ],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 25,
+          "first_switch_frame": 164,
+          "old_track_to_different_gt": [
+            163
+          ],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 26,
+          "first_switch_frame": 32,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 26,
+          "first_switch_frame": 184,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 26,
+          "first_switch_frame": 236,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 26,
+          "first_switch_frame": 265,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 88,
+          "first_switch_frame": 289,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": [
+            289
+          ]
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 95,
+          "first_switch_frame": 247,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 111,
+          "first_switch_frame": 210,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 112,
+          "first_switch_frame": 58,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000088_00290_v",
+          "gt_id": 115,
+          "first_switch_frame": 75,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000297_00000_v",
+          "gt_id": 158,
+          "first_switch_frame": 122,
+          "old_track_to_different_gt": [
+            119
+          ],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000297_00000_v",
+          "gt_id": 10,
+          "first_switch_frame": 95,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000297_00000_v",
+          "gt_id": 13,
+          "first_switch_frame": 130,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000297_00000_v",
+          "gt_id": 21,
+          "first_switch_frame": 130,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000297_02761_v",
+          "gt_id": 36,
+          "first_switch_frame": 40,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000297_02761_v",
+          "gt_id": 36,
+          "first_switch_frame": 116,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000297_02761_v",
+          "gt_id": 46,
+          "first_switch_frame": 202,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000297_02761_v",
+          "gt_id": 49,
+          "first_switch_frame": 330,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000297_02761_v",
+          "gt_id": 41,
+          "first_switch_frame": 241,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        },
+        {
+          "sequence": "uav0000297_02761_v",
+          "gt_id": 54,
+          "first_switch_frame": 263,
+          "old_track_to_different_gt": [],
+          "other_gt_to_new_track": []
+        }
+      ]
+    }
+  },
+  "thresholds_from_val_negatives": {
+    "motion_error": 0.1217618460258388,
+    "size_change": 0.1718844312695413,
+    "appearance_change": 0.08778131008148193,
+    "geometry": 2.4149690363441625,
+    "geometry_appearance": 2.924688642841361
+  }
+}

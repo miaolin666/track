@@ -1,0 +1,68 @@
+{
+  "protocol": {
+    "min_occlusion_frames": 2,
+    "before_max_clear_frames": 3,
+    "after_max_clear_frames": 5,
+    "match_iou": 0.5,
+    "detection_conf": 0.1,
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "tracks": "/root/autodl-tmp/results/val_960_aps_person_e20"
+  },
+  "all_events": {
+    "events": 57,
+    "same_id": 29,
+    "switched_id": 12,
+    "no_track_after": 3,
+    "no_track_before": 13,
+    "same_id_pct": 50.877
+  },
+  "detected_before_and_after": {
+    "events": 49,
+    "same_id": 29,
+    "switched_id": 12,
+    "no_track_after": 2,
+    "no_track_before": 6,
+    "same_id_pct": 59.184
+  },
+  "detected_before_and_after_with_heavy_occlusion": {
+    "events": 2,
+    "same_id": 0,
+    "switched_id": 1,
+    "no_track_after": 0,
+    "no_track_before": 1,
+    "same_id_pct": 0.0
+  },
+  "events_without_matched_detection_after": 4,
+  "recovery_failures_with_detections": {
+    "switched_id": {
+      "events": 12,
+      "first_detection_score_band": {
+        "high": 10,
+        "low": 2
+      },
+      "original_id_unmatched_frames": {
+        "3": 3,
+        "77": 1,
+        "15": 2,
+        "19": 1,
+        "30": 1,
+        "88": 1,
+        "84": 1,
+        "20": 1,
+        "13": 1
+      }
+    },
+    "no_track_after": {
+      "events": 2,
+      "first_detection_score_band": {
+        "low": 1,
+        "high": 1
+      },
+      "original_id_unmatched_frames": {
+        "6": 1,
+        "21": 1
+      }
+    }
+  }
+}

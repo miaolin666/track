@@ -1,0 +1,519 @@
+{
+  "val": {
+    "occlusion_events": 57,
+    "detector_supported_events": 49,
+    "baseline_failed_with_old_id": 11,
+    "baseline_failed_high_lost": 6,
+    "baseline_failed_high_lost_over_cost_threshold": {
+      "events": 5,
+      "sequence_counts": {
+        "uav0000086_00000_v": 4,
+        "uav0000339_00001_v": 1
+      },
+      "zero_iou": 2,
+      "other_ordinary_edge_on_detection": 3,
+      "detection_taken_by_other_track": 3,
+      "old_track_assigned_elsewhere": 0,
+      "both_unassigned": 2,
+      "both_unassigned_and_old_track_eligible": 2,
+      "frozen_candidate": {
+        "raw_iou": {
+          "passed": 0,
+          "selected": 0,
+          "selected_zero_iou": 0
+        },
+        "geometry": {
+          "passed": 1,
+          "selected": 0,
+          "selected_zero_iou": 0
+        },
+        "geometry_margin": {
+          "passed": 0,
+          "selected": 0,
+          "selected_zero_iou": 0
+        }
+      }
+    },
+    "variants": {
+      "gmc": {
+        "HOTA": 38.698,
+        "DetA": 32.008,
+        "AssA": 46.943,
+        "IDF1": 48.96,
+        "MOTA": 32.857,
+        "IDSW": 165,
+        "FP": 4630,
+        "FN": 16962,
+        "MOTP": 73.254,
+        "TP": 15442,
+        "candidate_edges": 0,
+        "selected_edges": 0,
+        "edge_outcomes": {},
+        "local_gt_agreement_among_classifiable_edges": null,
+        "supported_event_outcomes": {
+          "same_id": 32,
+          "switched_id": 10,
+          "no_track_before": 6,
+          "no_track_after": 1
+        },
+        "new_same_id": 0,
+        "lost_same_id": 0,
+        "same_id_in_baseline_failed_over_threshold": 0,
+        "per_sequence_idf1_delta": {
+          "uav0000086_00000_v": 0.0,
+          "uav0000117_02622_v": 0.0,
+          "uav0000137_00458_v": 0.0,
+          "uav0000182_00000_v": 0.0,
+          "uav0000268_05773_v": 0.0,
+          "uav0000305_00000_v": 0.0,
+          "uav0000339_00001_v": 0.0
+        }
+      },
+      "h3": {
+        "HOTA": 39.401,
+        "DetA": 32.545,
+        "AssA": 47.834,
+        "IDF1": 50.555,
+        "MOTA": 32.999,
+        "IDSW": 167,
+        "FP": 4929,
+        "FN": 16615,
+        "MOTP": 73.099,
+        "TP": 15789,
+        "candidate_edges": 223,
+        "selected_edges": 223,
+        "edge_outcomes": {
+          "ignored_in_evaluation": 72,
+          "unmatched_to_gt": 77,
+          "same_gt": 56,
+          "unknown_previous_gt": 4,
+          "different_gt": 14
+        },
+        "local_gt_agreement_among_classifiable_edges": 0.8,
+        "supported_event_outcomes": {
+          "same_id": 33,
+          "switched_id": 11,
+          "no_track_before": 4,
+          "no_track_after": 1
+        },
+        "new_same_id": 3,
+        "lost_same_id": 2,
+        "same_id_in_baseline_failed_over_threshold": 1,
+        "per_sequence_idf1_delta": {
+          "uav0000086_00000_v": 0.03,
+          "uav0000117_02622_v": 6.351,
+          "uav0000137_00458_v": 0.23,
+          "uav0000182_00000_v": -0.065,
+          "uav0000268_05773_v": 0.0,
+          "uav0000305_00000_v": 0.097,
+          "uav0000339_00001_v": 2.153
+        }
+      },
+      "raw_iou": {
+        "HOTA": 39.343,
+        "DetA": 32.441,
+        "AssA": 47.868,
+        "IDF1": 50.332,
+        "MOTA": 32.737,
+        "IDSW": 171,
+        "FP": 5004,
+        "FN": 16621,
+        "MOTP": 73.09,
+        "TP": 15783,
+        "candidate_edges": 235,
+        "selected_edges": 225,
+        "edge_outcomes": {
+          "ignored_in_evaluation": 55,
+          "unmatched_to_gt": 98,
+          "same_gt": 57,
+          "unknown_previous_gt": 4,
+          "different_gt": 11
+        },
+        "local_gt_agreement_among_classifiable_edges": 0.8382,
+        "supported_event_outcomes": {
+          "same_id": 32,
+          "switched_id": 12,
+          "no_track_before": 4,
+          "no_track_after": 1
+        },
+        "new_same_id": 2,
+        "lost_same_id": 2,
+        "same_id_in_baseline_failed_over_threshold": 1,
+        "per_sequence_idf1_delta": {
+          "uav0000086_00000_v": -0.493,
+          "uav0000117_02622_v": 5.682,
+          "uav0000137_00458_v": 1.938,
+          "uav0000182_00000_v": -0.241,
+          "uav0000268_05773_v": 0.0,
+          "uav0000305_00000_v": 0.097,
+          "uav0000339_00001_v": 2.144
+        }
+      },
+      "geometry": {
+        "HOTA": 38.791,
+        "DetA": 32.445,
+        "AssA": 46.525,
+        "IDF1": 49.717,
+        "MOTA": 32.542,
+        "IDSW": 181,
+        "FP": 5078,
+        "FN": 16600,
+        "MOTP": 73.065,
+        "TP": 15804,
+        "candidate_edges": 386,
+        "selected_edges": 335,
+        "edge_outcomes": {
+          "ignored_in_evaluation": 94,
+          "unmatched_to_gt": 137,
+          "different_gt": 29,
+          "same_gt": 69,
+          "unknown_previous_gt": 6
+        },
+        "local_gt_agreement_among_classifiable_edges": 0.7041,
+        "supported_event_outcomes": {
+          "same_id": 31,
+          "switched_id": 12,
+          "no_track_before": 5,
+          "no_track_after": 1
+        },
+        "new_same_id": 2,
+        "lost_same_id": 3,
+        "same_id_in_baseline_failed_over_threshold": 1,
+        "per_sequence_idf1_delta": {
+          "uav0000086_00000_v": -1.158,
+          "uav0000117_02622_v": 6.359,
+          "uav0000137_00458_v": -0.165,
+          "uav0000182_00000_v": -0.241,
+          "uav0000268_05773_v": 0.0,
+          "uav0000305_00000_v": 0.089,
+          "uav0000339_00001_v": -0.166
+        }
+      },
+      "geometry_margin": {
+        "HOTA": 38.785,
+        "DetA": 32.445,
+        "AssA": 46.51,
+        "IDF1": 49.725,
+        "MOTA": 32.564,
+        "IDSW": 177,
+        "FP": 5072,
+        "FN": 16603,
+        "MOTP": 73.066,
+        "TP": 15801,
+        "candidate_edges": 332,
+        "selected_edges": 332,
+        "edge_outcomes": {
+          "ignored_in_evaluation": 94,
+          "unmatched_to_gt": 138,
+          "different_gt": 27,
+          "same_gt": 67,
+          "unknown_previous_gt": 6
+        },
+        "local_gt_agreement_among_classifiable_edges": 0.7128,
+        "supported_event_outcomes": {
+          "same_id": 30,
+          "switched_id": 13,
+          "no_track_before": 5,
+          "no_track_after": 1
+        },
+        "new_same_id": 1,
+        "lost_same_id": 3,
+        "same_id_in_baseline_failed_over_threshold": 0,
+        "per_sequence_idf1_delta": {
+          "uav0000086_00000_v": -1.143,
+          "uav0000117_02622_v": 6.367,
+          "uav0000137_00458_v": -0.165,
+          "uav0000182_00000_v": -0.241,
+          "uav0000268_05773_v": 0.0,
+          "uav0000305_00000_v": 0.089,
+          "uav0000339_00001_v": -0.166
+        }
+      }
+    }
+  },
+  "test-dev": {
+    "occlusion_events": 319,
+    "detector_supported_events": 203,
+    "baseline_failed_with_old_id": 72,
+    "baseline_failed_high_lost": 24,
+    "baseline_failed_high_lost_over_cost_threshold": {
+      "events": 20,
+      "sequence_counts": {
+        "uav0000073_00600_v": 1,
+        "uav0000073_04464_v": 3,
+        "uav0000088_00290_v": 11,
+        "uav0000297_00000_v": 2,
+        "uav0000297_02761_v": 3
+      },
+      "zero_iou": 11,
+      "other_ordinary_edge_on_detection": 14,
+      "detection_taken_by_other_track": 14,
+      "old_track_assigned_elsewhere": 0,
+      "both_unassigned": 6,
+      "both_unassigned_and_old_track_eligible": 5,
+      "frozen_candidate": {
+        "raw_iou": {
+          "passed": 2,
+          "selected": 2,
+          "selected_zero_iou": 0
+        },
+        "geometry": {
+          "passed": 3,
+          "selected": 2,
+          "selected_zero_iou": 0
+        },
+        "geometry_margin": {
+          "passed": 2,
+          "selected": 2,
+          "selected_zero_iou": 0
+        }
+      }
+    },
+    "variants": {
+      "gmc": {
+        "HOTA": 27.739,
+        "DetA": 22.852,
+        "AssA": 34.355,
+        "IDF1": 33.915,
+        "MOTA": 17.521,
+        "IDSW": 967,
+        "FP": 16353,
+        "FN": 70259,
+        "MOTP": 70.039,
+        "TP": 35925,
+        "candidate_edges": 0,
+        "selected_edges": 0,
+        "edge_outcomes": {},
+        "local_gt_agreement_among_classifiable_edges": null,
+        "supported_event_outcomes": {
+          "no_track_before": 42,
+          "switched_id": 52,
+          "same_id": 89,
+          "no_track_after": 20
+        },
+        "new_same_id": 0,
+        "lost_same_id": 0,
+        "same_id_in_baseline_failed_over_threshold": 0,
+        "per_sequence_idf1_delta": {
+          "uav0000009_03358_v": 0.0,
+          "uav0000073_00600_v": 0.0,
+          "uav0000073_04464_v": 0.0,
+          "uav0000077_00720_v": 0.0,
+          "uav0000088_00290_v": 0.0,
+          "uav0000119_02301_v": 0.0,
+          "uav0000120_04775_v": 0.0,
+          "uav0000161_00000_v": 0.0,
+          "uav0000188_00000_v": 0.0,
+          "uav0000201_00000_v": 0.0,
+          "uav0000249_00001_v": 0.0,
+          "uav0000249_02688_v": 0.0,
+          "uav0000297_00000_v": 0.0,
+          "uav0000297_02761_v": 0.0,
+          "uav0000306_00230_v": 0.0,
+          "uav0000355_00001_v": 0.0,
+          "uav0000370_00001_v": 0.0
+        }
+      },
+      "h3": {
+        "HOTA": 27.711,
+        "DetA": 23.22,
+        "AssA": 33.781,
+        "IDF1": 34.506,
+        "MOTA": 16.905,
+        "IDSW": 999,
+        "FP": 17938,
+        "FN": 69297,
+        "MOTP": 69.912,
+        "TP": 36887,
+        "candidate_edges": 1036,
+        "selected_edges": 1036,
+        "edge_outcomes": {
+          "same_gt": 208,
+          "unmatched_to_gt": 449,
+          "different_gt": 75,
+          "unknown_previous_gt": 25,
+          "ignored_in_evaluation": 279
+        },
+        "local_gt_agreement_among_classifiable_edges": 0.735,
+        "supported_event_outcomes": {
+          "no_track_before": 36,
+          "no_track_after": 20,
+          "switched_id": 62,
+          "same_id": 85
+        },
+        "new_same_id": 6,
+        "lost_same_id": 10,
+        "same_id_in_baseline_failed_over_threshold": 4,
+        "per_sequence_idf1_delta": {
+          "uav0000009_03358_v": 1.787,
+          "uav0000073_00600_v": 0.491,
+          "uav0000073_04464_v": 0.753,
+          "uav0000077_00720_v": -0.98,
+          "uav0000088_00290_v": 0.33,
+          "uav0000119_02301_v": 0.319,
+          "uav0000120_04775_v": 1.596,
+          "uav0000161_00000_v": -0.017,
+          "uav0000188_00000_v": 5.691,
+          "uav0000201_00000_v": 2.401,
+          "uav0000249_00001_v": -0.46,
+          "uav0000249_02688_v": 0.0,
+          "uav0000297_00000_v": 1.451,
+          "uav0000297_02761_v": -3.539,
+          "uav0000306_00230_v": 4.579,
+          "uav0000355_00001_v": 7.867,
+          "uav0000370_00001_v": 0.0
+        }
+      },
+      "raw_iou": {
+        "HOTA": 27.783,
+        "DetA": 23.226,
+        "AssA": 33.927,
+        "IDF1": 34.737,
+        "MOTA": 16.759,
+        "IDSW": 1030,
+        "FP": 18247,
+        "FN": 69112,
+        "MOTP": 69.88,
+        "TP": 37072,
+        "candidate_edges": 1450,
+        "selected_edges": 1238,
+        "edge_outcomes": {
+          "different_gt": 99,
+          "unmatched_to_gt": 536,
+          "same_gt": 258,
+          "unknown_previous_gt": 24,
+          "ignored_in_evaluation": 321
+        },
+        "local_gt_agreement_among_classifiable_edges": 0.7227,
+        "supported_event_outcomes": {
+          "no_track_before": 35,
+          "no_track_after": 18,
+          "same_id": 82,
+          "switched_id": 68
+        },
+        "new_same_id": 9,
+        "lost_same_id": 16,
+        "same_id_in_baseline_failed_over_threshold": 4,
+        "per_sequence_idf1_delta": {
+          "uav0000009_03358_v": 1.033,
+          "uav0000073_00600_v": 2.01,
+          "uav0000073_04464_v": 0.457,
+          "uav0000077_00720_v": -0.029,
+          "uav0000088_00290_v": 1.053,
+          "uav0000119_02301_v": 0.319,
+          "uav0000120_04775_v": 1.688,
+          "uav0000161_00000_v": -0.019,
+          "uav0000188_00000_v": 5.691,
+          "uav0000201_00000_v": 2.422,
+          "uav0000249_00001_v": -0.484,
+          "uav0000249_02688_v": 0.0,
+          "uav0000297_00000_v": 1.784,
+          "uav0000297_02761_v": -3.714,
+          "uav0000306_00230_v": 5.084,
+          "uav0000355_00001_v": 1.639,
+          "uav0000370_00001_v": 0.0
+        }
+      },
+      "geometry": {
+        "HOTA": 27.012,
+        "DetA": 23.079,
+        "AssA": 32.301,
+        "IDF1": 33.451,
+        "MOTA": 16.049,
+        "IDSW": 1142,
+        "FP": 18929,
+        "FN": 69072,
+        "MOTP": 69.84,
+        "TP": 37112,
+        "candidate_edges": 2309,
+        "selected_edges": 1752,
+        "edge_outcomes": {
+          "same_gt": 271,
+          "different_gt": 169,
+          "unmatched_to_gt": 801,
+          "unknown_previous_gt": 40,
+          "ignored_in_evaluation": 471
+        },
+        "local_gt_agreement_among_classifiable_edges": 0.6159,
+        "supported_event_outcomes": {
+          "no_track_before": 37,
+          "no_track_after": 17,
+          "switched_id": 65,
+          "same_id": 84
+        },
+        "new_same_id": 11,
+        "lost_same_id": 16,
+        "same_id_in_baseline_failed_over_threshold": 5,
+        "per_sequence_idf1_delta": {
+          "uav0000009_03358_v": -2.808,
+          "uav0000073_00600_v": 1.752,
+          "uav0000073_04464_v": -1.325,
+          "uav0000077_00720_v": -1.007,
+          "uav0000088_00290_v": 0.618,
+          "uav0000119_02301_v": 0.319,
+          "uav0000120_04775_v": 1.463,
+          "uav0000161_00000_v": -0.163,
+          "uav0000188_00000_v": 5.679,
+          "uav0000201_00000_v": 2.389,
+          "uav0000249_00001_v": -0.554,
+          "uav0000249_02688_v": 0.0,
+          "uav0000297_00000_v": 0.134,
+          "uav0000297_02761_v": -8.41,
+          "uav0000306_00230_v": 4.32,
+          "uav0000355_00001_v": 7.867,
+          "uav0000370_00001_v": 0.0
+        }
+      },
+      "geometry_margin": {
+        "HOTA": 27.122,
+        "DetA": 23.11,
+        "AssA": 32.513,
+        "IDF1": 33.73,
+        "MOTA": 16.187,
+        "IDSW": 1106,
+        "FP": 18817,
+        "FN": 69073,
+        "MOTP": 69.836,
+        "TP": 37111,
+        "candidate_edges": 1680,
+        "selected_edges": 1680,
+        "edge_outcomes": {
+          "same_gt": 258,
+          "unmatched_to_gt": 771,
+          "different_gt": 166,
+          "unknown_previous_gt": 36,
+          "ignored_in_evaluation": 449
+        },
+        "local_gt_agreement_among_classifiable_edges": 0.6085,
+        "supported_event_outcomes": {
+          "no_track_before": 35,
+          "no_track_after": 18,
+          "switched_id": 68,
+          "same_id": 82
+        },
+        "new_same_id": 9,
+        "lost_same_id": 16,
+        "same_id_in_baseline_failed_over_threshold": 4,
+        "per_sequence_idf1_delta": {
+          "uav0000009_03358_v": -0.743,
+          "uav0000073_00600_v": 1.49,
+          "uav0000073_04464_v": -1.299,
+          "uav0000077_00720_v": -1.007,
+          "uav0000088_00290_v": 0.734,
+          "uav0000119_02301_v": 0.319,
+          "uav0000120_04775_v": 2.215,
+          "uav0000161_00000_v": -0.163,
+          "uav0000188_00000_v": 5.679,
+          "uav0000201_00000_v": 2.397,
+          "uav0000249_00001_v": -0.554,
+          "uav0000249_02688_v": 0.0,
+          "uav0000297_00000_v": 0.608,
+          "uav0000297_02761_v": -7.419,
+          "uav0000306_00230_v": 4.31,
+          "uav0000355_00001_v": 7.867,
+          "uav0000370_00001_v": 0.0
+        }
+      }
+    }
+  }
+}

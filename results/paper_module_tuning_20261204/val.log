@@ -1,0 +1,23 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+uav0000305_00000_v: 184 frames, 0 events, baseline reproduced
+uav0000182_00000_v: 363 frames, 1 events, baseline reproduced
+uav0000339_00001_v: 275 frames, 6 events, baseline reproduced
+uav0000137_00458_v: 233 frames, 9 events, baseline reproduced
+uav0000117_02622_v: 349 frames, 2 events, baseline reproduced
+uav0000086_00000_v: 464 frames, 39 events, baseline reproduced
+uav0000268_05773_v: 978 frames, 0 events, baseline reproduced
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+gmc {'HOTA': 38.698, 'AssA': 46.943, 'IDF1': 48.96, 'MOTA': 32.857, 'IDSW': 165, 'FP': 4630, 'FN': 16962} same_id 32 {}
+B010 {'HOTA': 38.623, 'AssA': 46.439, 'IDF1': 48.712, 'MOTA': 32.823, 'IDSW': 157, 'FP': 4828, 'FN': 16783} same_id 32 {'added_geometric_edges': 1078, 'removed_geometric_edges': 0}
+B005 {'HOTA': 38.329, 'AssA': 45.863, 'IDF1': 48.247, 'MOTA': 32.829, 'IDSW': 160, 'FP': 4732, 'FN': 16874} same_id 32 {'added_geometric_edges': 536, 'removed_geometric_edges': 0}
+B015 {'HOTA': 39.488, 'AssA': 48.423, 'IDF1': 50.585, 'MOTA': 32.792, 'IDSW': 154, 'FP': 4888, 'FN': 16736} same_id 33 {'added_geometric_edges': 1615, 'removed_geometric_edges': 0}
+B020 {'HOTA': 39.497, 'AssA': 48.507, 'IDF1': 50.675, 'MOTA': 32.749, 'IDSW': 156, 'FP': 4922, 'FN': 16714} same_id 33 {'added_geometric_edges': 2169, 'removed_geometric_edges': 0}
+B_lost005 {'HOTA': 38.441, 'AssA': 46.093, 'IDF1': 48.377, 'MOTA': 32.832, 'IDSW': 157, 'FP': 4766, 'FN': 16842} same_id 32 {'added_geometric_edges': 855, 'removed_geometric_edges': 0}
+AB005 {'HOTA': 38.629, 'AssA': 46.351, 'IDF1': 48.735, 'MOTA': 32.863, 'IDSW': 156, 'FP': 4814, 'FN': 16785} same_id 31 {'added_geometric_edges': 1073, 'removed_geometric_edges': 0, 'direction_changed_edges': 25861}
+AB010 {'HOTA': 38.709, 'AssA': 46.54, 'IDF1': 48.857, 'MOTA': 32.903, 'IDSW': 158, 'FP': 4804, 'FN': 16780} same_id 31 {'added_geometric_edges': 1068, 'removed_geometric_edges': 0, 'direction_changed_edges': 25787}

@@ -1,0 +1,31 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+uav0000009_03358_v: 219 frames, 1 events, baseline reproduced
+uav0000119_02301_v: 179 frames, 2 events, baseline reproduced
+uav0000073_00600_v: 328 frames, 21 events, baseline reproduced
+uav0000077_00720_v: 780 frames, 1 events, baseline reproduced
+uav0000073_04464_v: 312 frames, 112 events, baseline reproduced
+uav0000088_00290_v: 296 frames, 87 events, baseline reproduced
+uav0000188_00000_v: 260 frames, 1 events, baseline reproduced
+uav0000161_00000_v: 308 frames, 2 events, baseline reproduced
+uav0000249_02688_v: 244 frames, 0 events, baseline reproduced
+uav0000249_00001_v: 360 frames, 1 events, baseline reproduced
+uav0000201_00000_v: 677 frames, 4 events, baseline reproduced
+uav0000297_00000_v: 146 frames, 28 events, baseline reproduced
+uav0000306_00230_v: 420 frames, 3 events, baseline reproduced
+uav0000370_00001_v: 265 frames, 0 events, baseline reproduced
+uav0000355_00001_v: 468 frames, 3 events, baseline reproduced
+uav0000120_04775_v: 1000 frames, 6 events, baseline reproduced
+uav0000297_02761_v: 373 frames, 47 events, baseline reproduced
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+gmc {'HOTA': 27.739, 'AssA': 34.355, 'IDF1': 33.915, 'MOTA': 17.521, 'IDSW': 967, 'FP': 16353, 'FN': 70259} same_id 89 {}
+A {'HOTA': 27.479, 'AssA': 33.714, 'IDF1': 33.537, 'MOTA': 17.416, 'IDSW': 953, 'FP': 16414, 'FN': 70324} same_id 91 {'added_geometric_edges': 0, 'removed_geometric_edges': 0, 'direction_changed_edges': 74560}
+B {'HOTA': 28.136, 'AssA': 35.172, 'IDF1': 34.426, 'MOTA': 17.391, 'IDSW': 918, 'FP': 16885, 'FN': 69915} same_id 92 {'added_geometric_edges': 4634, 'removed_geometric_edges': 0}
+C {'HOTA': 26.171, 'AssA': 31.208, 'IDF1': 31.764, 'MOTA': 17.635, 'IDSW': 1112, 'FP': 15305, 'FN': 71041} same_id 76 {'added_geometric_edges': 0, 'removed_geometric_edges': 9826}
+AB {'HOTA': 27.919, 'AssA': 34.556, 'IDF1': 34.27, 'MOTA': 17.335, 'IDSW': 932, 'FP': 16944, 'FN': 69901} same_id 88 {'added_geometric_edges': 4580, 'removed_geometric_edges': 0, 'direction_changed_edges': 79687}
+AC {'HOTA': 26.335, 'AssA': 31.523, 'IDF1': 31.968, 'MOTA': 17.68, 'IDSW': 1100, 'FP': 15284, 'FN': 71027} same_id 77 {'added_geometric_edges': 0, 'removed_geometric_edges': 9661, 'direction_changed_edges': 65863}
+BC {'HOTA': 26.67, 'AssA': 32.163, 'IDF1': 32.456, 'MOTA': 17.533, 'IDSW': 1051, 'FP': 15872, 'FN': 70644} same_id 81 {'added_geometric_edges': 602, 'removed_geometric_edges': 6126}
+ABC {'HOTA': 26.778, 'AssA': 32.356, 'IDF1': 32.389, 'MOTA': 17.517, 'IDSW': 1025, 'FP': 15907, 'FN': 70652} same_id 80 {'added_geometric_edges': 627, 'removed_geometric_edges': 6084, 'direction_changed_edges': 70100}

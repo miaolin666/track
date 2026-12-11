@@ -1,0 +1,324 @@
+{
+  "protocol": "VisDrone pedestrian-only local evaluation using TrackEval metrics",
+  "ignore_policy": "Keep possible pedestrian matches (IoU >= .50); otherwise ignore regions with prediction IoA > .50 and class-2 people or invalid pedestrian annotations at IoU >= .50.",
+  "weights": "/root/autodl-tmp/code/uavdt_yolo11/yolo11s_fcm_mcatnn_p2/weights/best.pt",
+  "weights_sha256": "7b9f4790d5baa5e93b2d71892af61c77674dd1d6983f1af6c91eb6eb813862c7",
+  "dataset": "/root/autodl-tmp/VisDrone2019-MOT-val",
+  "model_person_id": 9,
+  "gt_class_id": 1,
+  "detector": {
+    "imgsz": 640,
+    "device": "0",
+    "cache_conf": 0.05,
+    "eval_conf": 0.1,
+    "match_iou": 0.5,
+    "nms_iou": 0.7,
+    "max_det": 1000
+  },
+  "tracker": {
+    "implementation": "/root/autodl-tmp/code/ultralytics/trackers/byte_tracker.py",
+    "frame_rate_arg": 30,
+    "tracker_type": "bytetrack",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true
+  },
+  "versions": {
+    "ultralytics": "8.3.239",
+    "torch": "2.5.1+cu124",
+    "trackeval": "1.1.0"
+  },
+  "sequences": {
+    "uav0000086_00000_v": {
+      "frames": 464,
+      "detection": {
+        "all": {
+          "gt": 14899,
+          "matched": 264,
+          "recall_pct": 1.772
+        },
+        "none": {
+          "gt": 9445,
+          "matched": 220,
+          "recall_pct": 2.329
+        },
+        "partial": {
+          "gt": 4523,
+          "matched": 44,
+          "recall_pct": 0.973
+        },
+        "heavy": {
+          "gt": 931,
+          "matched": 0,
+          "recall_pct": 0.0
+        },
+        "false_positives": 271
+      },
+      "tracking": {
+        "HOTA": 1.222,
+        "DetA": 0.485,
+        "AssA": 3.167,
+        "IDF1": 0.784,
+        "MOTA": 0.262,
+        "IDSW": 4,
+        "FP": 57,
+        "FN": 14799
+      }
+    },
+    "uav0000117_02622_v": {
+      "frames": 349,
+      "detection": {
+        "all": {
+          "gt": 8164,
+          "matched": 8,
+          "recall_pct": 0.098
+        },
+        "none": {
+          "gt": 4160,
+          "matched": 4,
+          "recall_pct": 0.096
+        },
+        "partial": {
+          "gt": 3825,
+          "matched": 4,
+          "recall_pct": 0.105
+        },
+        "heavy": {
+          "gt": 179,
+          "matched": 0,
+          "recall_pct": 0.0
+        },
+        "false_positives": 1243
+      },
+      "tracking": {
+        "HOTA": 0.056,
+        "DetA": 0.012,
+        "AssA": 0.271,
+        "IDF1": 0.0,
+        "MOTA": -0.857,
+        "IDSW": 0,
+        "FP": 70,
+        "FN": 8164
+      }
+    },
+    "uav0000137_00458_v": {
+      "frames": 233,
+      "detection": {
+        "all": {
+          "gt": 3792,
+          "matched": 635,
+          "recall_pct": 16.746
+        },
+        "none": {
+          "gt": 1840,
+          "matched": 346,
+          "recall_pct": 18.804
+        },
+        "partial": {
+          "gt": 1915,
+          "matched": 289,
+          "recall_pct": 15.091
+        },
+        "heavy": {
+          "gt": 37,
+          "matched": 0,
+          "recall_pct": 0.0
+        },
+        "false_positives": 2161
+      },
+      "tracking": {
+        "HOTA": 8.291,
+        "DetA": 6.185,
+        "AssA": 11.805,
+        "IDF1": 7.2,
+        "MOTA": -9.177,
+        "IDSW": 18,
+        "FP": 658,
+        "FN": 3464
+      }
+    },
+    "uav0000182_00000_v": {
+      "frames": 363,
+      "detection": {
+        "all": {
+          "gt": 845,
+          "matched": 49,
+          "recall_pct": 5.799
+        },
+        "none": {
+          "gt": 489,
+          "matched": 21,
+          "recall_pct": 4.294
+        },
+        "partial": {
+          "gt": 356,
+          "matched": 28,
+          "recall_pct": 7.865
+        },
+        "heavy": {
+          "gt": 0,
+          "matched": 0,
+          "recall_pct": null
+        },
+        "false_positives": 1139
+      },
+      "tracking": {
+        "HOTA": 1.317,
+        "DetA": 0.358,
+        "AssA": 4.992,
+        "IDF1": 0.562,
+        "MOTA": -25.68,
+        "IDSW": 0,
+        "FP": 220,
+        "FN": 842
+      }
+    },
+    "uav0000268_05773_v": {
+      "frames": 978,
+      "detection": {
+        "all": {
+          "gt": 891,
+          "matched": 0,
+          "recall_pct": 0.0
+        },
+        "none": {
+          "gt": 252,
+          "matched": 0,
+          "recall_pct": 0.0
+        },
+        "partial": {
+          "gt": 494,
+          "matched": 0,
+          "recall_pct": 0.0
+        },
+        "heavy": {
+          "gt": 145,
+          "matched": 0,
+          "recall_pct": 0.0
+        },
+        "false_positives": 2
+      },
+      "tracking": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "IDF1": 0.0,
+        "MOTA": 0.0,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 891
+      }
+    },
+    "uav0000305_00000_v": {
+      "frames": 184,
+      "detection": {
+        "all": {
+          "gt": 540,
+          "matched": 0,
+          "recall_pct": 0.0
+        },
+        "none": {
+          "gt": 540,
+          "matched": 0,
+          "recall_pct": 0.0
+        },
+        "partial": {
+          "gt": 0,
+          "matched": 0,
+          "recall_pct": null
+        },
+        "heavy": {
+          "gt": 0,
+          "matched": 0,
+          "recall_pct": null
+        },
+        "false_positives": 295
+      },
+      "tracking": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "IDF1": 0.0,
+        "MOTA": -11.852,
+        "IDSW": 0,
+        "FP": 64,
+        "FN": 540
+      }
+    },
+    "uav0000339_00001_v": {
+      "frames": 275,
+      "detection": {
+        "all": {
+          "gt": 3273,
+          "matched": 244,
+          "recall_pct": 7.455
+        },
+        "none": {
+          "gt": 1748,
+          "matched": 187,
+          "recall_pct": 10.698
+        },
+        "partial": {
+          "gt": 1302,
+          "matched": 46,
+          "recall_pct": 3.533
+        },
+        "heavy": {
+          "gt": 223,
+          "matched": 11,
+          "recall_pct": 4.933
+        },
+        "false_positives": 157
+      },
+      "tracking": {
+        "HOTA": 3.115,
+        "DetA": 1.461,
+        "AssA": 6.676,
+        "IDF1": 1.953,
+        "MOTA": -0.489,
+        "IDSW": 4,
+        "FP": 59,
+        "FN": 3226
+      }
+    }
+  },
+  "combined": {
+    "frames": 2846,
+    "detection": {
+      "all": {
+        "gt": 32404,
+        "matched": 1200,
+        "recall_pct": 3.703
+      },
+      "none": {
+        "gt": 18474,
+        "matched": 778,
+        "recall_pct": 4.211
+      },
+      "partial": {
+        "gt": 12415,
+        "matched": 411,
+        "recall_pct": 3.311
+      },
+      "heavy": {
+        "gt": 1515,
+        "matched": 11,
+        "recall_pct": 0.726
+      },
+      "false_positives": 5268
+    },
+    "tracking": {
+      "HOTA": 3.299,
+      "DetA": 1.191,
+      "AssA": 9.627,
+      "IDF1": 1.57,
+      "MOTA": -2.086,
+      "IDSW": 26,
+      "FP": 1128,
+      "FN": 31926
+    }
+  }
+}

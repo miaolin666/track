@@ -1,0 +1,108 @@
+{
+  "protocol": "VisDrone pedestrian-only local evaluation using TrackEval metrics",
+  "ignore_policy": "Keep possible pedestrian matches (IoU >= .50); otherwise ignore regions with prediction IoA > .50 and class-2 people or invalid pedestrian annotations at IoU >= .50.",
+  "weights": "/root/autodl-tmp/code/uavdt_yolo11/yolo11s_fcm_mcatnn_p2/weights/best.pt",
+  "weights_sha256": "7b9f4790d5baa5e93b2d71892af61c77674dd1d6983f1af6c91eb6eb813862c7",
+  "dataset": "/root/autodl-tmp/VisDrone2019-MOT-val",
+  "model_person_id": 9,
+  "gt_class_id": 1,
+  "detector": {
+    "imgsz": 640,
+    "device": "0",
+    "cache_conf": 0.05,
+    "eval_conf": 0.1,
+    "match_iou": 0.5,
+    "nms_iou": 0.7,
+    "max_det": 1000
+  },
+  "tracker": {
+    "implementation": "/root/autodl-tmp/code/ultralytics/trackers/byte_tracker.py",
+    "frame_rate_arg": 30,
+    "tracker_type": "bytetrack",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true
+  },
+  "versions": {
+    "ultralytics": "8.3.239",
+    "torch": "2.5.1+cu124",
+    "trackeval": "1.1.0"
+  },
+  "sequences": {
+    "uav0000305_00000_v": {
+      "frames": 184,
+      "detection": {
+        "all": {
+          "gt": 540,
+          "matched": 0,
+          "recall_pct": 0.0
+        },
+        "none": {
+          "gt": 540,
+          "matched": 0,
+          "recall_pct": 0.0
+        },
+        "partial": {
+          "gt": 0,
+          "matched": 0,
+          "recall_pct": null
+        },
+        "heavy": {
+          "gt": 0,
+          "matched": 0,
+          "recall_pct": null
+        },
+        "false_positives": 295
+      },
+      "tracking": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "IDF1": 0.0,
+        "MOTA": -11.852,
+        "IDSW": 0,
+        "FP": 64,
+        "FN": 540
+      }
+    }
+  },
+  "combined": {
+    "frames": 184,
+    "detection": {
+      "all": {
+        "gt": 540,
+        "matched": 0,
+        "recall_pct": 0.0
+      },
+      "none": {
+        "gt": 540,
+        "matched": 0,
+        "recall_pct": 0.0
+      },
+      "partial": {
+        "gt": 0,
+        "matched": 0,
+        "recall_pct": null
+      },
+      "heavy": {
+        "gt": 0,
+        "matched": 0,
+        "recall_pct": null
+      },
+      "false_positives": 295
+    },
+    "tracking": {
+      "HOTA": 0.0,
+      "DetA": 0.0,
+      "AssA": 0.0,
+      "IDF1": 0.0,
+      "MOTA": -11.852,
+      "IDSW": 0,
+      "FP": 64,
+      "FN": 540
+    }
+  }
+}

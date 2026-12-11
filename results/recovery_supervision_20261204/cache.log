@@ -1,0 +1,168 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Ultralytics: /root/autodl-tmp/code/ultralytics/__init__.py
+Weights: /root/autodl-tmp/results/train/aps_person_640_e20/weights/best.pt
+Model person ID: 0, VisDrone pedestrian ID: 1
+uav0000013_00000_v: 269 frames
+  1/269  boxes=25  tracks=9
+  50/269  boxes=28  tracks=17
+  100/269  boxes=31  tracks=13
+  150/269  boxes=24  tracks=12
+  200/269  boxes=44  tracks=21
+  250/269  boxes=44  tracks=23
+  269/269  boxes=39  tracks=19
+uav0000020_00406_v: 501 frames
+  1/501  boxes=34  tracks=19
+  50/501  boxes=37  tracks=17
+  100/501  boxes=27  tracks=14
+  150/501  boxes=26  tracks=12
+  200/501  boxes=22  tracks=12
+  250/501  boxes=37  tracks=17
+  300/501  boxes=34  tracks=16
+  350/501  boxes=40  tracks=14
+  400/501  boxes=39  tracks=11
+  450/501  boxes=23  tracks=10
+  500/501  boxes=26  tracks=11
+  501/501  boxes=21  tracks=10
+uav0000071_03240_v: 181 frames
+  1/181  boxes=35  tracks=10
+  50/181  boxes=26  tracks=2
+  100/181  boxes=7  tracks=0
+  150/181  boxes=16  tracks=5
+  181/181  boxes=26  tracks=7
+uav0000072_05448_v: 217 frames
+  1/217  boxes=107  tracks=34
+  50/217  boxes=174  tracks=53
+  100/217  boxes=103  tracks=29
+  150/217  boxes=87  tracks=18
+  200/217  boxes=45  tracks=14
+  217/217  boxes=48  tracks=17
+uav0000084_00000_v: 516 frames
+  1/516  boxes=127  tracks=53
+  50/516  boxes=147  tracks=49
+  100/516  boxes=99  tracks=17
+  150/516  boxes=107  tracks=50
+  200/516  boxes=112  tracks=48
+  250/516  boxes=138  tracks=51
+  300/516  boxes=129  tracks=46
+  350/516  boxes=125  tracks=50
+  400/516  boxes=130  tracks=46
+  450/516  boxes=136  tracks=50
+  500/516  boxes=126  tracks=52
+  516/516  boxes=106  tracks=47
+uav0000124_00944_v: 398 frames
+  1/398  boxes=31  tracks=8
+  50/398  boxes=30  tracks=9
+  100/398  boxes=32  tracks=12
+  150/398  boxes=43  tracks=11
+  200/398  boxes=30  tracks=10
+  250/398  boxes=38  tracks=14
+  300/398  boxes=33  tracks=13
+  350/398  boxes=37  tracks=15
+  398/398  boxes=38  tracks=9
+uav0000244_01440_v: 721 frames
+  1/721  boxes=19  tracks=2
+  50/721  boxes=23  tracks=4
+  100/721  boxes=32  tracks=9
+  150/721  boxes=23  tracks=9
+  200/721  boxes=22  tracks=5
+  250/721  boxes=16  tracks=7
+  300/721  boxes=30  tracks=7
+  350/721  boxes=32  tracks=7
+  400/721  boxes=36  tracks=7
+  450/721  boxes=41  tracks=8
+  500/721  boxes=34  tracks=11
+  550/721  boxes=29  tracks=8
+  600/721  boxes=23  tracks=5
+  650/721  boxes=34  tracks=7
+  700/721  boxes=40  tracks=9
+  721/721  boxes=49  tracks=10
+uav0000308_00000_v: 230 frames
+  1/230  boxes=63  tracks=17
+  50/230  boxes=83  tracks=22
+  100/230  boxes=68  tracks=17
+  150/230  boxes=70  tracks=21
+  200/230  boxes=65  tracks=21
+  230/230  boxes=49  tracks=20
+uav0000366_00001_v: 296 frames
+  1/296  boxes=74  tracks=19
+  50/296  boxes=83  tracks=19
+  100/296  boxes=76  tracks=18
+  150/296  boxes=70  tracks=24
+  200/296  boxes=82  tracks=27
+  250/296  boxes=56  tracks=20
+  296/296  boxes=44  tracks=12
+uav0000079_00480_v: 361 frames
+  1/361  boxes=76  tracks=35
+  50/361  boxes=75  tracks=34
+  100/361  boxes=63  tracks=14
+  150/361  boxes=65  tracks=28
+  200/361  boxes=49  tracks=20
+  250/361  boxes=39  tracks=19
+  300/361  boxes=23  tracks=13
+  350/361  boxes=27  tracks=14
+  361/361  boxes=34  tracks=13
+uav0000138_00000_v: 213 frames
+  1/213  boxes=190  tracks=58
+  50/213  boxes=168  tracks=45
+  100/213  boxes=178  tracks=44
+  150/213  boxes=180  tracks=39
+  200/213  boxes=181  tracks=9
+  213/213  boxes=102  tracks=17
+uav0000295_02300_v: 346 frames
+  1/346  boxes=112  tracks=35
+  50/346  boxes=84  tracks=11
+  100/346  boxes=59  tracks=11
+  150/346  boxes=52  tracks=1
+  200/346  boxes=26  tracks=1
+  250/346  boxes=45  tracks=1
+  300/346  boxes=150  tracks=12
+  346/346  boxes=49  tracks=4
+uav0000363_00001_v: 462 frames
+  1/462  boxes=34  tracks=10
+  50/462  boxes=36  tracks=11
+  100/462  boxes=38  tracks=12
+  150/462  boxes=38  tracks=13
+  200/462  boxes=39  tracks=10
+  250/462  boxes=42  tracks=11
+  300/462  boxes=37  tracks=8
+  350/462  boxes=37  tracks=9
+  400/462  boxes=32  tracks=9
+  450/462  boxes=25  tracks=5
+  462/462  boxes=32  tracks=8
+{
+  "frames": 4711,
+  "detection": {
+    "all": {
+      "gt": 88073,
+      "matched": 71958,
+      "recall_pct": 81.703
+    },
+    "none": {
+      "gt": 55349,
+      "matched": 47319,
+      "recall_pct": 85.492
+    },
+    "partial": {
+      "gt": 27877,
+      "matched": 21710,
+      "recall_pct": 77.878
+    },
+    "heavy": {
+      "gt": 4847,
+      "matched": 2929,
+      "recall_pct": 60.429
+    },
+    "false_positives": 95831
+  },
+  "tracking": {
+    "HOTA": 39.341,
+    "DetA": 43.676,
+    "AssA": 35.802,
+    "IDF1": 48.442,
+    "MOTA": 45.226,
+    "IDSW": 1453,
+    "FP": 21133,
+    "FN": 25655
+  }
+}
+Saved: /root/autodl-tmp/results/recovery_supervision_20261204/train_960_cache
