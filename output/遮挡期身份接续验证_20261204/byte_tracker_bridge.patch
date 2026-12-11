@@ -1,0 +1,23 @@
+--- byte_tracker.py
++++ byte_tracker_bridge.py
+@@ -337,6 +337,7 @@
+                 refind_stracks.append(track)
+         # Step 3: Second association, with low score detection boxes association the untrack to the low score detections
+         detections_second = self.init_track(results_second, feats_second)
++        lost_after_high = [strack_pool[i] for i in u_track if strack_pool[i].state == TrackState.Lost]
+         r_tracked_stracks = [strack_pool[i] for i in u_track if strack_pool[i].state == TrackState.Tracked]
+         # TODO: consider fusing scores or appearance features for second association.
+         dists = matching.iou_distance(r_tracked_stracks, detections_second)
+@@ -351,6 +352,12 @@
+                 track.re_activate(det, self.frame_id, new_id=False)
+                 refind_stracks.append(track)
+ 
++        bridge = getattr(self, "bridge_low_score", None)
++        if bridge is not None and lost_after_high and len(_u_detection_second):
++            remaining_low = [detections_second[i] for i in _u_detection_second]
++            for track, detection in bridge(lost_after_high, remaining_low):
++                track.re_activate(detection, self.frame_id, new_id=False)
++                refind_stracks.append(track)
+         for it in u_track:
+             track = r_tracked_stracks[it]
+             if track.state != TrackState.Lost:

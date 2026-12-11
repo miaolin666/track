@@ -1,0 +1,28 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+uav0000009_03358_v: 219 frames, 1 events, baseline reproduced
+uav0000119_02301_v: 179 frames, 2 events, baseline reproduced
+uav0000088_00290_v: 296 frames, 87 events, baseline reproduced
+uav0000073_00600_v: 328 frames, 21 events, baseline reproduced
+uav0000073_04464_v: 312 frames, 112 events, baseline reproduced
+uav0000077_00720_v: 780 frames, 1 events, baseline reproduced
+uav0000161_00000_v: 308 frames, 2 events, baseline reproduced
+uav0000188_00000_v: 260 frames, 1 events, baseline reproduced
+uav0000249_02688_v: 244 frames, 0 events, baseline reproduced
+uav0000297_00000_v: 146 frames, 28 events, baseline reproduced
+uav0000201_00000_v: 677 frames, 4 events, baseline reproduced
+uav0000249_00001_v: 360 frames, 1 events, baseline reproduced
+uav0000306_00230_v: 420 frames, 3 events, baseline reproduced
+uav0000370_00001_v: 265 frames, 0 events, baseline reproduced
+uav0000120_04775_v: 1000 frames, 6 events, baseline reproduced
+uav0000355_00001_v: 468 frames, 3 events, baseline reproduced
+uav0000297_02761_v: 373 frames, 47 events, baseline reproduced
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+gmc HOTA=27.739 AssA=34.355 IDF1=33.915 MOTA=17.521 IDSW=967 FP=16353 FN=70259 {'candidate_edges': 0, 'selected_edges': 0}
+h3 HOTA=27.711 AssA=33.781 IDF1=34.506 MOTA=16.905 IDSW=999 FP=17938 FN=69297 {'candidate_edges': 1036, 'selected_edges': 1036}
+raw_iou HOTA=27.783 AssA=33.927 IDF1=34.737 MOTA=16.759 IDSW=1030 FP=18247 FN=69112 {'candidate_edges': 1450, 'selected_edges': 1238}
+geometry HOTA=27.012 AssA=32.301 IDF1=33.451 MOTA=16.049 IDSW=1142 FP=18929 FN=69072 {'candidate_edges': 2309, 'selected_edges': 1752}
+geometry_margin HOTA=27.122 AssA=32.513 IDF1=33.73 MOTA=16.187 IDSW=1106 FP=18817 FN=69073 {'candidate_edges': 1680, 'selected_edges': 1680}

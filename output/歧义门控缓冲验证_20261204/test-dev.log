@@ -1,0 +1,32 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+uav0000119_02301_v: 179 frames, 2 events, baseline reproduced
+uav0000009_03358_v: 219 frames, 1 events, baseline reproduced
+uav0000161_00000_v: 308 frames, 2 events, baseline reproduced
+uav0000073_00600_v: 328 frames, 21 events, baseline reproduced
+uav0000188_00000_v: 260 frames, 1 events, baseline reproduced
+uav0000077_00720_v: 780 frames, 1 events, baseline reproduced
+uav0000088_00290_v: 296 frames, 87 events, baseline reproduced
+uav0000073_04464_v: 312 frames, 112 events, baseline reproduced
+uav0000249_02688_v: 244 frames, 0 events, baseline reproduced
+uav0000297_00000_v: 146 frames, 28 events, baseline reproduced
+uav0000249_00001_v: 360 frames, 1 events, baseline reproduced
+uav0000201_00000_v: 677 frames, 4 events, baseline reproduced
+uav0000306_00230_v: 420 frames, 3 events, baseline reproduced
+uav0000120_04775_v: 1000 frames, 6 events, baseline reproduced
+uav0000370_00001_v: 265 frames, 0 events, baseline reproduced
+uav0000355_00001_v: 468 frames, 3 events, baseline reproduced
+uav0000297_02761_v: 373 frames, 47 events, baseline reproduced
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+gmc {'HOTA': 27.739, 'AssA': 34.355, 'IDF1': 33.915, 'MOTA': 17.521, 'IDSW': 967, 'FP': 16353, 'FN': 70259} same_id 89 expanded_assignments {}
+B010 {'HOTA': 28.136, 'AssA': 35.172, 'IDF1': 34.426, 'MOTA': 17.391, 'IDSW': 918, 'FP': 16885, 'FN': 69915} same_id 92 expanded_assignments {}
+B020 {'HOTA': 28.384, 'AssA': 35.678, 'IDF1': 35.077, 'MOTA': 17.311, 'IDSW': 897, 'FP': 17189, 'FN': 69716} same_id 88 expanded_assignments {'unknown_previous_gt': 13, 'same_gt': 121, 'unmatched_to_gt': 181, 'different_gt': 20, 'ignored_in_evaluation': 123}
+shared {'HOTA': 28.283, 'AssA': 35.537, 'IDF1': 34.554, 'MOTA': 17.4, 'IDSW': 926, 'FP': 16871, 'FN': 69911} same_id 92 expanded_assignments {}
+cascade {'HOTA': 28.23, 'AssA': 35.319, 'IDF1': 34.878, 'MOTA': 17.335, 'IDSW': 892, 'FP': 17204, 'FN': 69681} same_id 91 expanded_assignments {'unknown_previous_gt': 15, 'same_gt': 122, 'unmatched_to_gt': 177, 'ignored_in_evaluation': 119, 'different_gt': 23}
+col_margin {'HOTA': 28.596, 'AssA': 36.166, 'IDF1': 35.216, 'MOTA': 17.424, 'IDSW': 883, 'FP': 17068, 'FN': 69732} same_id 92 expanded_assignments {'unknown_previous_gt': 11, 'same_gt': 100, 'unmatched_to_gt': 133, 'different_gt': 14, 'ignored_in_evaluation': 98}
+both_margin {'HOTA': 28.587, 'AssA': 36.134, 'IDF1': 35.187, 'MOTA': 17.431, 'IDSW': 893, 'FP': 17063, 'FN': 69719} same_id 93 expanded_assignments {'same_gt': 87, 'unmatched_to_gt': 112, 'different_gt': 12, 'unknown_previous_gt': 9, 'ignored_in_evaluation': 76}
+pair_adaptive {'HOTA': 28.439, 'AssA': 35.788, 'IDF1': 35.027, 'MOTA': 17.456, 'IDSW': 879, 'FP': 17068, 'FN': 69702} same_id 95 expanded_assignments {'same_gt': 85, 'unmatched_to_gt': 111, 'different_gt': 12, 'unknown_previous_gt': 9, 'ignored_in_evaluation': 76}

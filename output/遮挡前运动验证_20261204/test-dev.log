@@ -1,0 +1,22 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+uav0000009_03358_v: 219 frames, 1 events, baseline reproduced
+uav0000073_00600_v: 328 frames, 21 events, baseline reproduced
+uav0000073_04464_v: 312 frames, 112 events, baseline reproduced
+uav0000077_00720_v: 780 frames, 1 events, baseline reproduced
+uav0000088_00290_v: 296 frames, 87 events, baseline reproduced
+uav0000119_02301_v: 179 frames, 2 events, baseline reproduced
+uav0000120_04775_v: 1000 frames, 6 events, baseline reproduced
+uav0000161_00000_v: 308 frames, 2 events, baseline reproduced
+uav0000188_00000_v: 260 frames, 1 events, baseline reproduced
+uav0000201_00000_v: 677 frames, 4 events, baseline reproduced
+uav0000249_00001_v: 360 frames, 1 events, baseline reproduced
+uav0000249_02688_v: 244 frames, 0 events, baseline reproduced
+uav0000297_00000_v: 146 frames, 28 events, baseline reproduced
+uav0000297_02761_v: 373 frames, 47 events, baseline reproduced
+uav0000306_00230_v: 420 frames, 3 events, baseline reproduced
+uav0000355_00001_v: 468 frames, 3 events, baseline reproduced
+uav0000370_00001_v: 265 frames, 0 events, baseline reproduced
+kf MOTA=17.521 HOTA=27.739 AssA=34.355 IDF1=33.915 IDSW=967 FP=16353 FN=70259
+ols MOTA=17.378 HOTA=27.619 AssA=34.187 IDF1=33.463 IDSW=973 FP=16471 FN=70287
+robust MOTA=17.319 HOTA=27.668 AssA=34.32 IDF1=33.695 IDSW=973 FP=16520 FN=70301
+quality MOTA=17.389 HOTA=27.734 AssA=34.449 IDF1=33.654 IDSW=990 FP=16459 FN=70271

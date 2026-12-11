@@ -1,0 +1,198 @@
+{
+  "split": {
+    "fit": [
+      "uav0000013_00000_v",
+      "uav0000020_00406_v",
+      "uav0000071_03240_v",
+      "uav0000072_05448_v",
+      "uav0000084_00000_v",
+      "uav0000124_00944_v",
+      "uav0000244_01440_v",
+      "uav0000308_00000_v",
+      "uav0000366_00001_v"
+    ],
+    "holdout": [
+      "uav0000079_00480_v",
+      "uav0000138_00000_v",
+      "uav0000295_02300_v",
+      "uav0000363_00001_v"
+    ]
+  },
+  "features": [
+    "lost_age",
+    "history",
+    "score",
+    "original_cost",
+    "center_distance",
+    "size_ratio"
+  ],
+  "horizon": 15,
+  "training_sample": "shared_pareto_events",
+  "threshold_calibration": "match_age5_acceptance_count_on_fit",
+  "rank_comparison": "holdout ranking only, with expected retention at least 80%",
+  "fit": {
+    "candidates": 456,
+    "eligible": 123,
+    "current_positive": 35,
+    "future_positive": 45,
+    "eligible_by_video": {
+      "uav0000013_00000_v": 3,
+      "uav0000020_00406_v": 6,
+      "uav0000071_03240_v": 1,
+      "uav0000072_05448_v": 16,
+      "uav0000084_00000_v": 53,
+      "uav0000124_00944_v": 7,
+      "uav0000244_01440_v": 3,
+      "uav0000308_00000_v": 14,
+      "uav0000366_00001_v": 20
+    }
+  },
+  "holdout": {
+    "candidates": 361,
+    "eligible": 132,
+    "current_positive": 36,
+    "future_positive": 62,
+    "eligible_by_video": {
+      "uav0000079_00480_v": 32,
+      "uav0000138_00000_v": 75,
+      "uav0000295_02300_v": 11,
+      "uav0000363_00001_v": 14
+    }
+  },
+  "fit_age5_keep_count": 61,
+  "holdout_comparison": {
+    "all_h3": {
+      "accepted": 132,
+      "beneficial_accepted": 62,
+      "harmful_accepted": 70
+    },
+    "age5": {
+      "accepted": 74,
+      "beneficial_accepted": 40,
+      "harmful_accepted": 34
+    },
+    "frame_supervision": {
+      "accepted": 74,
+      "beneficial_accepted": 44,
+      "harmful_accepted": 30,
+      "roc_auc": 0.6901,
+      "at_80pct_benefit": {
+        "accepted": 87,
+        "beneficial_accepted": 50,
+        "harmful_accepted": 37
+      }
+    },
+    "future_supervision": {
+      "accepted": 69,
+      "beneficial_accepted": 43,
+      "harmful_accepted": 26,
+      "roc_auc": 0.6931,
+      "at_80pct_benefit": {
+        "accepted": 90,
+        "beneficial_accepted": 50,
+        "harmful_accepted": 40
+      }
+    }
+  }
+}
+{
+  "split": {
+    "fit": [
+      "uav0000013_00000_v",
+      "uav0000020_00406_v",
+      "uav0000071_03240_v",
+      "uav0000072_05448_v",
+      "uav0000084_00000_v",
+      "uav0000124_00944_v",
+      "uav0000244_01440_v",
+      "uav0000308_00000_v",
+      "uav0000366_00001_v"
+    ],
+    "holdout": [
+      "uav0000079_00480_v",
+      "uav0000138_00000_v",
+      "uav0000295_02300_v",
+      "uav0000363_00001_v"
+    ]
+  },
+  "features": [
+    "lost_age",
+    "history",
+    "score",
+    "original_cost",
+    "center_distance",
+    "size_ratio",
+    "recent_motion_residual",
+    "recent_motion_samples",
+    "detection_margin",
+    "track_margin"
+  ],
+  "horizon": 15,
+  "training_sample": "shared_pareto_events",
+  "threshold_calibration": "match_age5_acceptance_count_on_fit",
+  "rank_comparison": "holdout ranking only, with expected retention at least 80%",
+  "fit": {
+    "candidates": 456,
+    "eligible": 123,
+    "current_positive": 35,
+    "future_positive": 45,
+    "eligible_by_video": {
+      "uav0000013_00000_v": 3,
+      "uav0000020_00406_v": 6,
+      "uav0000071_03240_v": 1,
+      "uav0000072_05448_v": 16,
+      "uav0000084_00000_v": 53,
+      "uav0000124_00944_v": 7,
+      "uav0000244_01440_v": 3,
+      "uav0000308_00000_v": 14,
+      "uav0000366_00001_v": 20
+    }
+  },
+  "holdout": {
+    "candidates": 361,
+    "eligible": 132,
+    "current_positive": 36,
+    "future_positive": 62,
+    "eligible_by_video": {
+      "uav0000079_00480_v": 32,
+      "uav0000138_00000_v": 75,
+      "uav0000295_02300_v": 11,
+      "uav0000363_00001_v": 14
+    }
+  },
+  "fit_age5_keep_count": 61,
+  "holdout_comparison": {
+    "all_h3": {
+      "accepted": 132,
+      "beneficial_accepted": 62,
+      "harmful_accepted": 70
+    },
+    "age5": {
+      "accepted": 74,
+      "beneficial_accepted": 40,
+      "harmful_accepted": 34
+    },
+    "frame_supervision": {
+      "accepted": 82,
+      "beneficial_accepted": 48,
+      "harmful_accepted": 34,
+      "roc_auc": 0.7076,
+      "at_80pct_benefit": {
+        "accepted": 87,
+        "beneficial_accepted": 50,
+        "harmful_accepted": 37
+      }
+    },
+    "future_supervision": {
+      "accepted": 69,
+      "beneficial_accepted": 42,
+      "harmful_accepted": 27,
+      "roc_auc": 0.7002,
+      "at_80pct_benefit": {
+        "accepted": 86,
+        "beneficial_accepted": 50,
+        "harmful_accepted": 36
+      }
+    }
+  }
+}

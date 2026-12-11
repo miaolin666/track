@@ -1,0 +1,202 @@
+{
+  "dataset": "/root/autodl-tmp/VisDrone2019-MOT-val",
+  "reference": "/root/autodl-tmp/results/val_960_bytetrack_gmc/h3_gmc",
+  "sequences": [
+    "uav0000117_02622_v",
+    "uav0000182_00000_v",
+    "uav0000268_05773_v",
+    "uav0000305_00000_v",
+    "uav0000339_00001_v"
+  ],
+  "verified_reference": true,
+  "minimum_observable_anchor_frames": 3,
+  "windows_exclude_decision_frame": true,
+  "counterfactuals": 103,
+  "by_horizon": {
+    "5": {
+      "outcomes": {
+        "accept_better": 10,
+        "reject_better": 12,
+        "equal": 25,
+        "tradeoff": 5,
+        "insufficient_followup": 51
+      },
+      "by_current_quality": {
+        "ignored_or_not_emitted": {
+          "insufficient_followup": 3
+        },
+        "no_pedestrian_match": {
+          "reject_better": 7,
+          "tradeoff": 4,
+          "accept_better": 2,
+          "insufficient_followup": 2,
+          "equal": 3
+        },
+        "other_pedestrian": {
+          "equal": 3,
+          "reject_better": 3,
+          "accept_better": 1
+        },
+        "same_pedestrian": {
+          "accept_better": 7,
+          "equal": 19,
+          "tradeoff": 1,
+          "reject_better": 2
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 46
+        }
+      },
+      "by_sequence": {
+        "uav0000117_02622_v": {
+          "accept_better": 7,
+          "reject_better": 10,
+          "equal": 19,
+          "tradeoff": 4,
+          "insufficient_followup": 42
+        },
+        "uav0000182_00000_v": {
+          "insufficient_followup": 2,
+          "accept_better": 1,
+          "reject_better": 1
+        },
+        "uav0000268_05773_v": {},
+        "uav0000305_00000_v": {
+          "insufficient_followup": 5,
+          "equal": 1
+        },
+        "uav0000339_00001_v": {
+          "insufficient_followup": 2,
+          "accept_better": 2,
+          "tradeoff": 1,
+          "reject_better": 1,
+          "equal": 5
+        }
+      }
+    },
+    "15": {
+      "outcomes": {
+        "accept_better": 9,
+        "reject_better": 11,
+        "equal": 24,
+        "tradeoff": 7,
+        "insufficient_followup": 52
+      },
+      "by_current_quality": {
+        "ignored_or_not_emitted": {
+          "insufficient_followup": 3
+        },
+        "no_pedestrian_match": {
+          "reject_better": 6,
+          "tradeoff": 6,
+          "accept_better": 1,
+          "insufficient_followup": 2,
+          "equal": 3
+        },
+        "other_pedestrian": {
+          "equal": 3,
+          "reject_better": 3,
+          "accept_better": 1
+        },
+        "same_pedestrian": {
+          "accept_better": 7,
+          "equal": 18,
+          "tradeoff": 1,
+          "reject_better": 2,
+          "insufficient_followup": 1
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 46
+        }
+      },
+      "by_sequence": {
+        "uav0000117_02622_v": {
+          "accept_better": 7,
+          "reject_better": 9,
+          "equal": 18,
+          "tradeoff": 5,
+          "insufficient_followup": 43
+        },
+        "uav0000182_00000_v": {
+          "insufficient_followup": 2,
+          "accept_better": 1,
+          "reject_better": 1
+        },
+        "uav0000268_05773_v": {},
+        "uav0000305_00000_v": {
+          "insufficient_followup": 5,
+          "equal": 1
+        },
+        "uav0000339_00001_v": {
+          "insufficient_followup": 2,
+          "tradeoff": 2,
+          "reject_better": 1,
+          "accept_better": 1,
+          "equal": 5
+        }
+      }
+    },
+    "30": {
+      "outcomes": {
+        "accept_better": 8,
+        "reject_better": 11,
+        "equal": 22,
+        "tradeoff": 8,
+        "insufficient_followup": 54
+      },
+      "by_current_quality": {
+        "ignored_or_not_emitted": {
+          "insufficient_followup": 3
+        },
+        "no_pedestrian_match": {
+          "reject_better": 5,
+          "tradeoff": 7,
+          "accept_better": 1,
+          "insufficient_followup": 3,
+          "equal": 2
+        },
+        "other_pedestrian": {
+          "equal": 3,
+          "reject_better": 3,
+          "insufficient_followup": 1
+        },
+        "same_pedestrian": {
+          "accept_better": 7,
+          "equal": 17,
+          "reject_better": 3,
+          "tradeoff": 1,
+          "insufficient_followup": 1
+        },
+        "unknown_anchor": {
+          "insufficient_followup": 46
+        }
+      },
+      "by_sequence": {
+        "uav0000117_02622_v": {
+          "accept_better": 6,
+          "reject_better": 9,
+          "equal": 16,
+          "tradeoff": 6,
+          "insufficient_followup": 45
+        },
+        "uav0000182_00000_v": {
+          "insufficient_followup": 2,
+          "accept_better": 1,
+          "reject_better": 1
+        },
+        "uav0000268_05773_v": {},
+        "uav0000305_00000_v": {
+          "insufficient_followup": 5,
+          "equal": 1
+        },
+        "uav0000339_00001_v": {
+          "insufficient_followup": 2,
+          "tradeoff": 2,
+          "reject_better": 1,
+          "accept_better": 1,
+          "equal": 5
+        }
+      }
+    }
+  }
+}

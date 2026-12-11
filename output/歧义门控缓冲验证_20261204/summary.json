@@ -1,0 +1,764 @@
+{
+  "val": {
+    "supported_events": 49,
+    "variants": {
+      "gmc": {
+        "scores": {
+          "HOTA": 38.698,
+          "AssA": 46.943,
+          "IDF1": 48.96,
+          "MOTA": 32.857,
+          "IDSW": 165,
+          "FP": 4630,
+          "FN": 16962
+        },
+        "delta_vs_B020": {
+          "HOTA": -0.799,
+          "AssA": -1.564,
+          "IDF1": -1.715,
+          "MOTA": 0.108,
+          "IDSW": 9,
+          "FP": -292,
+          "FN": 248
+        },
+        "same_id": 32,
+        "new_same_id": 0,
+        "lost_same_id": 0,
+        "sequences_IDF1_up_down_tied": [
+          0,
+          0,
+          7
+        ],
+        "expanded_edge_precision_where_classified": null,
+        "candidate_edge_counts": {},
+        "expanded_assignments": {}
+      },
+      "B010": {
+        "scores": {
+          "HOTA": 38.623,
+          "AssA": 46.439,
+          "IDF1": 48.712,
+          "MOTA": 32.823,
+          "IDSW": 157,
+          "FP": 4828,
+          "FN": 16783
+        },
+        "delta_vs_B020": {
+          "HOTA": -0.874,
+          "AssA": -2.068,
+          "IDF1": -1.963,
+          "MOTA": 0.074,
+          "IDSW": 1,
+          "FP": -94,
+          "FN": 69
+        },
+        "same_id": 32,
+        "new_same_id": 1,
+        "lost_same_id": 1,
+        "sequences_IDF1_up_down_tied": [
+          3,
+          3,
+          1
+        ],
+        "expanded_edge_precision_where_classified": null,
+        "candidate_edge_counts": {},
+        "expanded_assignments": {}
+      },
+      "B020": {
+        "scores": {
+          "HOTA": 39.497,
+          "AssA": 48.507,
+          "IDF1": 50.675,
+          "MOTA": 32.749,
+          "IDSW": 156,
+          "FP": 4922,
+          "FN": 16714
+        },
+        "delta_vs_B020": {
+          "HOTA": 0.0,
+          "AssA": 0.0,
+          "IDF1": 0.0,
+          "MOTA": 0.0,
+          "IDSW": 0,
+          "FP": 0,
+          "FN": 0
+        },
+        "same_id": 33,
+        "new_same_id": 2,
+        "lost_same_id": 1,
+        "sequences_IDF1_up_down_tied": [
+          5,
+          1,
+          1
+        ],
+        "expanded_edge_precision_where_classified": 0.9722,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 1112,
+          "admitted_new_edges": 1112
+        },
+        "expanded_assignments": {
+          "count": 84,
+          "outcomes": {
+            "same_gt": 35,
+            "unmatched_to_gt": 29,
+            "ignored_in_evaluation": 17,
+            "unknown_previous_gt": 2,
+            "different_gt": 1
+          },
+          "by_margin": {
+            "passes_both": {
+              "same_gt": 31,
+              "unmatched_to_gt": 20,
+              "unknown_previous_gt": 2,
+              "ignored_in_evaluation": 14,
+              "different_gt": 1
+            },
+            "fails_either": {
+              "unmatched_to_gt": 9,
+              "same_gt": 4,
+              "ignored_in_evaluation": 3
+            }
+          }
+        }
+      },
+      "shared": {
+        "scores": {
+          "HOTA": 38.632,
+          "AssA": 46.467,
+          "IDF1": 48.735,
+          "MOTA": 32.731,
+          "IDSW": 160,
+          "FP": 4852,
+          "FN": 16786
+        },
+        "delta_vs_B020": {
+          "HOTA": -0.865,
+          "AssA": -2.04,
+          "IDF1": -1.94,
+          "MOTA": -0.018,
+          "IDSW": 4,
+          "FP": -70,
+          "FN": 72
+        },
+        "same_id": 32,
+        "new_same_id": 1,
+        "lost_same_id": 1,
+        "sequences_IDF1_up_down_tied": [
+          3,
+          3,
+          1
+        ],
+        "expanded_edge_precision_where_classified": null,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 1128,
+          "admitted_new_edges": 0
+        },
+        "expanded_assignments": {}
+      },
+      "cascade": {
+        "scores": {
+          "HOTA": 39.441,
+          "AssA": 48.369,
+          "IDF1": 50.57,
+          "MOTA": 32.774,
+          "IDSW": 154,
+          "FP": 4907,
+          "FN": 16723
+        },
+        "delta_vs_B020": {
+          "HOTA": -0.056,
+          "AssA": -0.138,
+          "IDF1": -0.105,
+          "MOTA": 0.025,
+          "IDSW": -2,
+          "FP": -15,
+          "FN": 9
+        },
+        "same_id": 33,
+        "new_same_id": 2,
+        "lost_same_id": 1,
+        "sequences_IDF1_up_down_tied": [
+          5,
+          1,
+          1
+        ],
+        "expanded_edge_precision_where_classified": 0.9722,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 1106,
+          "admitted_new_edges": 84
+        },
+        "expanded_assignments": {
+          "count": 84,
+          "outcomes": {
+            "same_gt": 35,
+            "unmatched_to_gt": 30,
+            "ignored_in_evaluation": 16,
+            "unknown_previous_gt": 2,
+            "different_gt": 1
+          },
+          "by_margin": {
+            "passes_both": {
+              "same_gt": 31,
+              "unmatched_to_gt": 21,
+              "unknown_previous_gt": 2,
+              "ignored_in_evaluation": 14,
+              "different_gt": 1
+            },
+            "fails_either": {
+              "unmatched_to_gt": 9,
+              "same_gt": 4,
+              "ignored_in_evaluation": 2
+            }
+          }
+        }
+      },
+      "col_margin": {
+        "scores": {
+          "HOTA": 39.368,
+          "AssA": 48.151,
+          "IDF1": 50.311,
+          "MOTA": 32.758,
+          "IDSW": 153,
+          "FP": 4919,
+          "FN": 16717
+        },
+        "delta_vs_B020": {
+          "HOTA": -0.129,
+          "AssA": -0.356,
+          "IDF1": -0.364,
+          "MOTA": 0.009,
+          "IDSW": -3,
+          "FP": -3,
+          "FN": 3
+        },
+        "same_id": 32,
+        "new_same_id": 1,
+        "lost_same_id": 1,
+        "sequences_IDF1_up_down_tied": [
+          4,
+          2,
+          1
+        ],
+        "expanded_edge_precision_where_classified": 0.9697,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 1116,
+          "admitted_new_edges": 144
+        },
+        "expanded_assignments": {
+          "count": 76,
+          "outcomes": {
+            "same_gt": 32,
+            "unmatched_to_gt": 25,
+            "unknown_previous_gt": 2,
+            "ignored_in_evaluation": 16,
+            "different_gt": 1
+          },
+          "by_margin": {
+            "passes_both": {
+              "same_gt": 31,
+              "unmatched_to_gt": 20,
+              "unknown_previous_gt": 2,
+              "ignored_in_evaluation": 14,
+              "different_gt": 1
+            },
+            "fails_either": {
+              "unmatched_to_gt": 5,
+              "same_gt": 1,
+              "ignored_in_evaluation": 2
+            }
+          }
+        }
+      },
+      "both_margin": {
+        "scores": {
+          "HOTA": 39.388,
+          "AssA": 48.195,
+          "IDF1": 50.37,
+          "MOTA": 32.786,
+          "IDSW": 154,
+          "FP": 4905,
+          "FN": 16721
+        },
+        "delta_vs_B020": {
+          "HOTA": -0.109,
+          "AssA": -0.312,
+          "IDF1": -0.305,
+          "MOTA": 0.037,
+          "IDSW": -2,
+          "FP": -17,
+          "FN": 7
+        },
+        "same_id": 32,
+        "new_same_id": 1,
+        "lost_same_id": 1,
+        "sequences_IDF1_up_down_tied": [
+          4,
+          2,
+          1
+        ],
+        "expanded_edge_precision_where_classified": 0.9688,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 1125,
+          "admitted_new_edges": 68
+        },
+        "expanded_assignments": {
+          "count": 68,
+          "outcomes": {
+            "same_gt": 31,
+            "unmatched_to_gt": 20,
+            "unknown_previous_gt": 2,
+            "ignored_in_evaluation": 14,
+            "different_gt": 1
+          },
+          "by_margin": {
+            "passes_both": {
+              "same_gt": 31,
+              "unmatched_to_gt": 20,
+              "unknown_previous_gt": 2,
+              "ignored_in_evaluation": 14,
+              "different_gt": 1
+            },
+            "fails_either": {}
+          }
+        }
+      },
+      "pair_adaptive": {
+        "scores": {
+          "HOTA": 39.34,
+          "AssA": 48.07,
+          "IDF1": 50.287,
+          "MOTA": 32.805,
+          "IDSW": 152,
+          "FP": 4895,
+          "FN": 16727
+        },
+        "delta_vs_B020": {
+          "HOTA": -0.157,
+          "AssA": -0.437,
+          "IDF1": -0.388,
+          "MOTA": 0.056,
+          "IDSW": -4,
+          "FP": -27,
+          "FN": 13
+        },
+        "same_id": 32,
+        "new_same_id": 1,
+        "lost_same_id": 1,
+        "sequences_IDF1_up_down_tied": [
+          4,
+          2,
+          1
+        ],
+        "expanded_edge_precision_where_classified": 0.9688,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 1120,
+          "admitted_new_edges": 69
+        },
+        "expanded_assignments": {
+          "count": 69,
+          "outcomes": {
+            "same_gt": 31,
+            "unmatched_to_gt": 21,
+            "unknown_previous_gt": 2,
+            "ignored_in_evaluation": 14,
+            "different_gt": 1
+          },
+          "by_margin": {
+            "passes_both": {
+              "same_gt": 31,
+              "unmatched_to_gt": 21,
+              "unknown_previous_gt": 2,
+              "ignored_in_evaluation": 14,
+              "different_gt": 1
+            },
+            "fails_either": {}
+          }
+        }
+      }
+    }
+  },
+  "test-dev": {
+    "supported_events": 203,
+    "variants": {
+      "gmc": {
+        "scores": {
+          "HOTA": 27.739,
+          "AssA": 34.355,
+          "IDF1": 33.915,
+          "MOTA": 17.521,
+          "IDSW": 967,
+          "FP": 16353,
+          "FN": 70259
+        },
+        "delta_vs_B020": {
+          "HOTA": -0.645,
+          "AssA": -1.323,
+          "IDF1": -1.162,
+          "MOTA": 0.21,
+          "IDSW": 70,
+          "FP": -836,
+          "FN": 543
+        },
+        "same_id": 89,
+        "new_same_id": 0,
+        "lost_same_id": 0,
+        "sequences_IDF1_up_down_tied": [
+          0,
+          0,
+          17
+        ],
+        "expanded_edge_precision_where_classified": null,
+        "candidate_edge_counts": {},
+        "expanded_assignments": {}
+      },
+      "B010": {
+        "scores": {
+          "HOTA": 28.136,
+          "AssA": 35.172,
+          "IDF1": 34.426,
+          "MOTA": 17.391,
+          "IDSW": 918,
+          "FP": 16885,
+          "FN": 69915
+        },
+        "delta_vs_B020": {
+          "HOTA": -0.248,
+          "AssA": -0.506,
+          "IDF1": -0.651,
+          "MOTA": 0.08,
+          "IDSW": 21,
+          "FP": -304,
+          "FN": 199
+        },
+        "same_id": 92,
+        "new_same_id": 8,
+        "lost_same_id": 5,
+        "sequences_IDF1_up_down_tied": [
+          10,
+          4,
+          3
+        ],
+        "expanded_edge_precision_where_classified": null,
+        "candidate_edge_counts": {},
+        "expanded_assignments": {}
+      },
+      "B020": {
+        "scores": {
+          "HOTA": 28.384,
+          "AssA": 35.678,
+          "IDF1": 35.077,
+          "MOTA": 17.311,
+          "IDSW": 897,
+          "FP": 17189,
+          "FN": 69716
+        },
+        "delta_vs_B020": {
+          "HOTA": 0.0,
+          "AssA": 0.0,
+          "IDF1": 0.0,
+          "MOTA": 0.0,
+          "IDSW": 0,
+          "FP": 0,
+          "FN": 0
+        },
+        "same_id": 88,
+        "new_same_id": 7,
+        "lost_same_id": 8,
+        "sequences_IDF1_up_down_tied": [
+          12,
+          2,
+          3
+        ],
+        "expanded_edge_precision_where_classified": 0.8582,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 4859,
+          "admitted_new_edges": 4859
+        },
+        "expanded_assignments": {
+          "count": 458,
+          "outcomes": {
+            "unknown_previous_gt": 13,
+            "same_gt": 121,
+            "unmatched_to_gt": 181,
+            "different_gt": 20,
+            "ignored_in_evaluation": 123
+          },
+          "by_margin": {
+            "passes_both": {
+              "same_gt": 89,
+              "unmatched_to_gt": 106,
+              "different_gt": 11,
+              "unknown_previous_gt": 10,
+              "ignored_in_evaluation": 72
+            },
+            "fails_either": {
+              "unknown_previous_gt": 3,
+              "same_gt": 32,
+              "unmatched_to_gt": 75,
+              "ignored_in_evaluation": 51,
+              "different_gt": 9
+            }
+          }
+        }
+      },
+      "shared": {
+        "scores": {
+          "HOTA": 28.283,
+          "AssA": 35.537,
+          "IDF1": 34.554,
+          "MOTA": 17.4,
+          "IDSW": 926,
+          "FP": 16871,
+          "FN": 69911
+        },
+        "delta_vs_B020": {
+          "HOTA": -0.101,
+          "AssA": -0.141,
+          "IDF1": -0.523,
+          "MOTA": 0.089,
+          "IDSW": 29,
+          "FP": -318,
+          "FN": 195
+        },
+        "same_id": 92,
+        "new_same_id": 9,
+        "lost_same_id": 6,
+        "sequences_IDF1_up_down_tied": [
+          10,
+          4,
+          3
+        ],
+        "expanded_edge_precision_where_classified": null,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 5039,
+          "admitted_new_edges": 0
+        },
+        "expanded_assignments": {}
+      },
+      "cascade": {
+        "scores": {
+          "HOTA": 28.23,
+          "AssA": 35.319,
+          "IDF1": 34.878,
+          "MOTA": 17.335,
+          "IDSW": 892,
+          "FP": 17204,
+          "FN": 69681
+        },
+        "delta_vs_B020": {
+          "HOTA": -0.154,
+          "AssA": -0.359,
+          "IDF1": -0.199,
+          "MOTA": 0.024,
+          "IDSW": -5,
+          "FP": 15,
+          "FN": -35
+        },
+        "same_id": 91,
+        "new_same_id": 8,
+        "lost_same_id": 6,
+        "sequences_IDF1_up_down_tied": [
+          12,
+          2,
+          3
+        ],
+        "expanded_edge_precision_where_classified": 0.8414,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 4923,
+          "admitted_new_edges": 456
+        },
+        "expanded_assignments": {
+          "count": 456,
+          "outcomes": {
+            "unknown_previous_gt": 15,
+            "same_gt": 122,
+            "unmatched_to_gt": 177,
+            "ignored_in_evaluation": 119,
+            "different_gt": 23
+          },
+          "by_margin": {
+            "passes_both": {
+              "same_gt": 92,
+              "unmatched_to_gt": 105,
+              "different_gt": 10,
+              "unknown_previous_gt": 10,
+              "ignored_in_evaluation": 72
+            },
+            "fails_either": {
+              "unknown_previous_gt": 5,
+              "same_gt": 30,
+              "unmatched_to_gt": 72,
+              "ignored_in_evaluation": 47,
+              "different_gt": 13
+            }
+          }
+        }
+      },
+      "col_margin": {
+        "scores": {
+          "HOTA": 28.596,
+          "AssA": 36.166,
+          "IDF1": 35.216,
+          "MOTA": 17.424,
+          "IDSW": 883,
+          "FP": 17068,
+          "FN": 69732
+        },
+        "delta_vs_B020": {
+          "HOTA": 0.212,
+          "AssA": 0.488,
+          "IDF1": 0.139,
+          "MOTA": 0.113,
+          "IDSW": -14,
+          "FP": -121,
+          "FN": 16
+        },
+        "same_id": 92,
+        "new_same_id": 9,
+        "lost_same_id": 6,
+        "sequences_IDF1_up_down_tied": [
+          12,
+          2,
+          3
+        ],
+        "expanded_edge_precision_where_classified": 0.8772,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 4880,
+          "admitted_new_edges": 849
+        },
+        "expanded_assignments": {
+          "count": 356,
+          "outcomes": {
+            "unknown_previous_gt": 11,
+            "same_gt": 100,
+            "unmatched_to_gt": 133,
+            "different_gt": 14,
+            "ignored_in_evaluation": 98
+          },
+          "by_margin": {
+            "passes_both": {
+              "same_gt": 87,
+              "unmatched_to_gt": 111,
+              "different_gt": 12,
+              "unknown_previous_gt": 10,
+              "ignored_in_evaluation": 74
+            },
+            "fails_either": {
+              "unknown_previous_gt": 1,
+              "same_gt": 13,
+              "ignored_in_evaluation": 24,
+              "unmatched_to_gt": 22,
+              "different_gt": 2
+            }
+          }
+        }
+      },
+      "both_margin": {
+        "scores": {
+          "HOTA": 28.587,
+          "AssA": 36.134,
+          "IDF1": 35.187,
+          "MOTA": 17.431,
+          "IDSW": 893,
+          "FP": 17063,
+          "FN": 69719
+        },
+        "delta_vs_B020": {
+          "HOTA": 0.203,
+          "AssA": 0.456,
+          "IDF1": 0.11,
+          "MOTA": 0.12,
+          "IDSW": -4,
+          "FP": -126,
+          "FN": 3
+        },
+        "same_id": 93,
+        "new_same_id": 9,
+        "lost_same_id": 5,
+        "sequences_IDF1_up_down_tied": [
+          12,
+          2,
+          3
+        ],
+        "expanded_edge_precision_where_classified": 0.8788,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 4949,
+          "admitted_new_edges": 296
+        },
+        "expanded_assignments": {
+          "count": 296,
+          "outcomes": {
+            "same_gt": 87,
+            "unmatched_to_gt": 112,
+            "different_gt": 12,
+            "unknown_previous_gt": 9,
+            "ignored_in_evaluation": 76
+          },
+          "by_margin": {
+            "passes_both": {
+              "same_gt": 87,
+              "unmatched_to_gt": 112,
+              "different_gt": 12,
+              "unknown_previous_gt": 9,
+              "ignored_in_evaluation": 76
+            },
+            "fails_either": {}
+          }
+        }
+      },
+      "pair_adaptive": {
+        "scores": {
+          "HOTA": 28.439,
+          "AssA": 35.788,
+          "IDF1": 35.027,
+          "MOTA": 17.456,
+          "IDSW": 879,
+          "FP": 17068,
+          "FN": 69702
+        },
+        "delta_vs_B020": {
+          "HOTA": 0.055,
+          "AssA": 0.11,
+          "IDF1": -0.05,
+          "MOTA": 0.145,
+          "IDSW": -18,
+          "FP": -121,
+          "FN": -14
+        },
+        "same_id": 95,
+        "new_same_id": 10,
+        "lost_same_id": 4,
+        "sequences_IDF1_up_down_tied": [
+          11,
+          3,
+          3
+        ],
+        "expanded_edge_precision_where_classified": 0.8763,
+        "candidate_edge_counts": {
+          "new_edges_at_large_buffer": 5031,
+          "admitted_new_edges": 293
+        },
+        "expanded_assignments": {
+          "count": 293,
+          "outcomes": {
+            "same_gt": 85,
+            "unmatched_to_gt": 111,
+            "different_gt": 12,
+            "unknown_previous_gt": 9,
+            "ignored_in_evaluation": 76
+          },
+          "by_margin": {
+            "passes_both": {
+              "same_gt": 85,
+              "unmatched_to_gt": 111,
+              "different_gt": 12,
+              "unknown_previous_gt": 9,
+              "ignored_in_evaluation": 76
+            },
+            "fails_either": {}
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "gmc": {
+    "modules": "gmc"
+  },
+  "B010": {
+    "modules": "B"
+  },
+  "B020": {
+    "modules": "B",
+    "settings": {
+      "buffer": 0.2
+    }
+  },
+  "AB010": {
+    "modules": "AB",
+    "settings": {
+      "ocm_weight": 0.1
+    }
+  }
+}

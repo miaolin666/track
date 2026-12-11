@@ -1,0 +1,17 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+uav0000182_00000_v: 363 frames, 1 events, baseline reproduced
+uav0000137_00458_v: 233 frames, 9 events, baseline reproduced
+uav0000086_00000_v: 464 frames, 39 events, baseline reproduced
+uav0000305_00000_v: 184 frames, 0 events, baseline reproduced
+uav0000117_02622_v: 349 frames, 2 events, baseline reproduced
+uav0000339_00001_v: 275 frames, 6 events, baseline reproduced
+uav0000268_05773_v: 978 frames, 0 events, baseline reproduced
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+gmc HOTA=38.698 AssA=46.943 IDF1=48.96 MOTA=32.857 IDSW=165 FP=4630 FN=16962 {'candidate_edges': 0, 'selected_edges': 0}
+h3 HOTA=39.401 AssA=47.834 IDF1=50.555 MOTA=32.999 IDSW=167 FP=4929 FN=16615 {'candidate_edges': 223, 'selected_edges': 223}
+raw_iou HOTA=39.343 AssA=47.868 IDF1=50.332 MOTA=32.737 IDSW=171 FP=5004 FN=16621 {'candidate_edges': 235, 'selected_edges': 225}
+geometry HOTA=38.791 AssA=46.525 IDF1=49.717 MOTA=32.542 IDSW=181 FP=5078 FN=16600 {'candidate_edges': 386, 'selected_edges': 335}
+geometry_margin HOTA=38.785 AssA=46.51 IDF1=49.725 MOTA=32.564 IDSW=177 FP=5072 FN=16603 {'candidate_edges': 332, 'selected_edges': 332}

@@ -1,0 +1,38 @@
+{
+  "val": {
+    "events": 10,
+    "first_loss_frame_detection": {
+      "high": 7,
+      "none": 2,
+      "below_tracker_threshold": 1
+    },
+    "switch_frame_detection": {
+      "high": 10
+    },
+    "with_low_only_between_old_and_switch": 3,
+    "with_low_only_within_five_frames_after_old_match": 1,
+    "with_any_in_threshold_before_switch": 6,
+    "consecutive_direct_switches": 4,
+    "switch_during_occlusion": 9
+  },
+  "test-dev": {
+    "events": 52,
+    "first_loss_frame_detection": {
+      "below_tracker_threshold": 13,
+      "none": 12,
+      "low_only": 7,
+      "high": 20
+    },
+    "switch_frame_detection": {
+      "high": 45,
+      "none": 3,
+      "below_tracker_threshold": 1,
+      "low_only": 3
+    },
+    "with_low_only_between_old_and_switch": 26,
+    "with_low_only_within_five_frames_after_old_match": 18,
+    "with_any_in_threshold_before_switch": 36,
+    "consecutive_direct_switches": 12,
+    "switch_during_occlusion": 43
+  }
+}

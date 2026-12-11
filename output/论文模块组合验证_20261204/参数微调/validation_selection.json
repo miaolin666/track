@@ -1,0 +1,21 @@
+{
+  "B": {
+    "selected": "B020",
+    "passed_validation_criteria": true,
+    "ranking": [
+      "B020",
+      "B015",
+      "B010",
+      "B_lost005",
+      "B005"
+    ]
+  },
+  "AB": {
+    "selected": "AB010",
+    "passed_validation_criteria": false,
+    "ranking": [
+      "AB010",
+      "AB005"
+    ]
+  }
+}
