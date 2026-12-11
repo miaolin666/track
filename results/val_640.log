@@ -1,0 +1,115 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Ultralytics: /root/autodl-tmp/code/ultralytics/__init__.py
+Weights: /root/autodl-tmp/code/uavdt_yolo11/yolo11s_fcm_mcatnn_p2/weights/best.pt
+Model person ID: 9, VisDrone pedestrian ID: 1
+uav0000086_00000_v: 464 frames
+  1/464  boxes=5  tracks=1
+  50/464  boxes=2  tracks=2
+  100/464  boxes=6  tracks=1
+  150/464  boxes=2  tracks=0
+  200/464  boxes=2  tracks=0
+  250/464  boxes=0  tracks=0
+  300/464  boxes=3  tracks=0
+  350/464  boxes=5  tracks=0
+  400/464  boxes=5  tracks=2
+  450/464  boxes=5  tracks=0
+  464/464  boxes=4  tracks=0
+uav0000117_02622_v: 349 frames
+  1/349  boxes=10  tracks=1
+  50/349  boxes=11  tracks=0
+  100/349  boxes=13  tracks=0
+  150/349  boxes=11  tracks=0
+  200/349  boxes=18  tracks=0
+  250/349  boxes=7  tracks=0
+  300/349  boxes=9  tracks=2
+  349/349  boxes=5  tracks=0
+uav0000137_00458_v: 233 frames
+  1/233  boxes=34  tracks=10
+  50/233  boxes=13  tracks=6
+  100/233  boxes=55  tracks=12
+  150/233  boxes=38  tracks=8
+  200/233  boxes=32  tracks=2
+  233/233  boxes=13  tracks=2
+uav0000182_00000_v: 363 frames
+  1/363  boxes=2  tracks=0
+  50/363  boxes=5  tracks=0
+  100/363  boxes=6  tracks=0
+  150/363  boxes=4  tracks=0
+  200/363  boxes=6  tracks=3
+  250/363  boxes=10  tracks=0
+  300/363  boxes=13  tracks=0
+  350/363  boxes=7  tracks=0
+  363/363  boxes=1  tracks=0
+uav0000268_05773_v: 978 frames
+  1/978  boxes=0  tracks=0
+  50/978  boxes=0  tracks=0
+  100/978  boxes=0  tracks=0
+  150/978  boxes=0  tracks=0
+  200/978  boxes=0  tracks=0
+  250/978  boxes=0  tracks=0
+  300/978  boxes=0  tracks=0
+  350/978  boxes=0  tracks=0
+  400/978  boxes=0  tracks=0
+  450/978  boxes=0  tracks=0
+  500/978  boxes=0  tracks=0
+  550/978  boxes=0  tracks=0
+  600/978  boxes=0  tracks=0
+  650/978  boxes=0  tracks=0
+  700/978  boxes=0  tracks=0
+  750/978  boxes=0  tracks=0
+  800/978  boxes=0  tracks=0
+  850/978  boxes=0  tracks=0
+  900/978  boxes=0  tracks=0
+  950/978  boxes=0  tracks=0
+  978/978  boxes=0  tracks=0
+uav0000305_00000_v: 184 frames
+  1/184  boxes=0  tracks=0
+  50/184  boxes=1  tracks=1
+  100/184  boxes=3  tracks=0
+  150/184  boxes=1  tracks=0
+  184/184  boxes=3  tracks=0
+uav0000339_00001_v: 275 frames
+  1/275  boxes=0  tracks=0
+  50/275  boxes=0  tracks=0
+  100/275  boxes=1  tracks=0
+  150/275  boxes=2  tracks=0
+  200/275  boxes=8  tracks=2
+  250/275  boxes=5  tracks=2
+  275/275  boxes=3  tracks=1
+{
+  "frames": 2846,
+  "detection": {
+    "all": {
+      "gt": 32404,
+      "matched": 1200,
+      "recall_pct": 3.703
+    },
+    "none": {
+      "gt": 18474,
+      "matched": 778,
+      "recall_pct": 4.211
+    },
+    "partial": {
+      "gt": 12415,
+      "matched": 411,
+      "recall_pct": 3.311
+    },
+    "heavy": {
+      "gt": 1515,
+      "matched": 11,
+      "recall_pct": 0.726
+    },
+    "false_positives": 5268
+  },
+  "tracking": {
+    "HOTA": 3.299,
+    "DetA": 1.191,
+    "AssA": 9.627,
+    "IDF1": 1.57,
+    "MOTA": -2.086,
+    "IDSW": 26,
+    "FP": 1128,
+    "FN": 31926
+  }
+}
+Saved: /root/autodl-tmp/results/val_640
